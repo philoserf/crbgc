@@ -1,6 +1,6 @@
 {
   "name": "crbgc",
-  "compatibility_date": "2026-10-12",
+  "compatibility_date": "2026-12-01",
   // The build gate, and its only definition: Workers Builds runs it on every
   // push, task deploy before deploying, and task check through a dry run.
   // - bun fmt checks all but layouts/ and assets/ (bunfig.toml). bun is pinned
