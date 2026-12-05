@@ -1,7 +1,7 @@
 ---
 title: "How to Calculate Your Golf Anti-Handicap"
 description: "The anti-handicap averages the worst eight of a golfer's last 20 score differentials, the Handicap Index run in reverse; the gap between the two measures how steady a player is."
-date: 2026-12-11
+date: 2026-12-18
 ---
 
 A Handicap Index says how well you can play. An anti-handicap says how badly. It is the same arithmetic run from the other end: the index averages the best eight of your last 20 score differentials, and the anti-handicap averages the worst eight. TheGrint put it in its app in 2021, right under the index. Anyone with 20 posted rounds can work it out by hand.

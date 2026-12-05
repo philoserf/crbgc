@@ -1,7 +1,7 @@
 ---
 title: "A Simulator Curriculum in Golf Architecture"
 description: "A winter simulator curriculum in modern golf architecture: twelve courses by Tom Doak, David Kidd, Coore & Crenshaw, and Mike DeVries, each played ten times from different tees."
-date: 2026-12-25
+date: 2026-12-11
 ---
 
 Winter in Grand Rapids sends me indoors, to a GSPro bay at The Leaderboard on Plainfield Avenue. A simulator can't give you the walk, the wind, or the turf, but it can teach architecture: where the trouble sits, which side of the fairway opens the green, what a hole asks of you and what it lets you get away with. Play your rounds with that in mind and a winter in the bay becomes a course of study.
