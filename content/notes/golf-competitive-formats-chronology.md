@@ -13,7 +13,7 @@ Foursomes
 Stroke play (medal play)  
 : Total strokes over the round or rounds decide the result, allowing many players to compete simultaneously. First referenced at St Andrews in 1759; the term "stroke play" entered the R&A rules only in 1913, "medal play" having been standard before.
 
-Bogey competition  
+[Bogey competition](/notes/colonel-bogey-and-the-bogey-competition/)  
 : Each player competes against a fixed standard ("ground") score rather than an opponent, winning or losing each hole against that figure while all compete at once. Dates to about 1891 and forms the conceptual bridge between match and stroke logic.
 
 Stableford  

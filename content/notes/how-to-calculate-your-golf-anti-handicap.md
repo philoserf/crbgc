@@ -14,7 +14,7 @@ Two golfers can share an index and play very different golf, because the index l
 
 My own numbers make the case. My Handicap Index is 14.8. The worst eight of my last 20 differentials are 34.3, 32.3, 32.1, 30.8, 29.1, 24.2, 22.2, and 21.8. They add up to 226.8, and divided by eight that is an anti-handicap of 28.4. The gap is 13.6 strokes, and half of those eight rounds came from one week in Washington in August 2026, my first rounds after almost three years away from the game.
 
-The Club keeps its own ledger. The [Club Bogey Handicap](/governance/standing-rules/) averages a Member's margin against Colonel Bogey over the last ten rounds, and since All Rounds Count, the good days and the bad sit in one number.
+The Club keeps its own ledger. The [Club Bogey Handicap](/governance/standing-rules/) averages a Member's margin against [Colonel Bogey](/notes/colonel-bogey-and-the-bogey-competition/) over the last ten rounds, and since All Rounds Count, the good days and the bad sit in one number.
 
 Sources:
 

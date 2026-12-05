@@ -4,7 +4,7 @@ description: "The Crown, a public course on the southwest edge of Traverse City,
 date: 2027-01-01
 ---
 
-The Crown Golf Club sits on the southwest edge of Traverse City, near Grawn, and belongs to a particular generation of northern Michigan golf: the residential course of the late twentieth century, built into glacial hills, woods, and wetlands rather than laid out to imitate an old parkland club. Its claim is usefulness: it gives a good share of the landscape pleasure people go north for, without resort prices or resort airs.
+The Crown Golf Club sits on the southwest edge of Traverse City, near Grawn, and belongs to a particular generation of [northern Michigan golf](/notes/michigan-golf/): the residential course of the late twentieth century, built into glacial hills, woods, and wetlands rather than laid out to imitate an old parkland club. Its claim is usefulness: it gives a good share of the landscape pleasure people go north for, without resort prices or resort airs.
 
 The club's scorecard says "Est. 1998," and Golf Digest credits the design to Gary Pulsipher with Steve White. Pulsipher also designed the Leelanau Club at Bahle Farms near Suttons Bay, which opened a year later. Bahle Farms, cut into cherry orchards with nearly every tee shot elevated, shows a bolder hand with the same kind of ground.
 
