@@ -14,7 +14,7 @@ The great hickory golfers learned individual clubs almost as one learns individu
 
 Steel did not abolish those skills. It changed the bargain between golfer and club.
 
-The United States Golf Association approved steel shafts in 1924. The R&A followed in 1929. Steel was widely adopted during the early 1930s because it offered less torsion and much greater manufacturing consistency. Every club in a set began to behave like its neighbors. Golf equipment became more reproducible, more predictable, and eventually more powerful. Inverness credits Billy Burke's 1931 U.S. Open at the club as the first won with steel-shafted clubs.
+The United States Golf Association approved [steel shafts](/notes/golfs-transition-from-hickory-to-steel-shafts/) in 1924. The R&A followed in 1929. Steel was widely adopted during the early 1930s because it offered less torsion and much greater manufacturing consistency. Every club in a set began to behave like its neighbors. Golf equipment became more reproducible, more predictable, and eventually more powerful. Inverness credits Billy Burke's 1931 U.S. Open at the club as the first won with steel-shafted clubs.
 
 The advantage was real. Golf adopted steel because steel was better suited to the direction competitive golf was moving.
 
@@ -38,7 +38,7 @@ He made that too.
 
 John W. Fischer had won the United States Amateur Championship with hickory-shafted clubs.
 
-The official record reduces the finish to a line: Fischer defeated McLean on the 37th hole at Garden City Golf Club. The equipment is what makes the line matter. The Society of Hickory Golfers identifies Fischer as the last player to win the U.S. Amateur using wood-shafted clubs.
+The official record reduces the finish to a line: Fischer defeated McLean on the 37th hole at Garden City Golf Club. The equipment is what makes the line matter. The [Society of Hickory Golfers](/notes/society-of-hickory-golfers-overview/) identifies Fischer as the last player to win the U.S. Amateur using wood-shafted clubs.
 
 Nothing magical happened when the putt fell. Hickory shafts did not become obsolete that afternoon, nor did every golfer replace his clubs the following morning. Technological eras rarely end so neatly. The transition had begun years earlier and continued afterward.
 
