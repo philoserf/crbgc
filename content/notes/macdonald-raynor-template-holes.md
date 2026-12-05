@@ -1,7 +1,7 @@
 ---
 title: "Macdonald-Raynor Template Holes"
 description: "A field guide to the template holes of C. B. Macdonald, Seth Raynor, and Charles Banks: Redan, Short, Eden, Biarritz, Cape, Road, Alps, and the rest, each a reusable strategic problem rather than a copy of a famous hole."
-date: 2026-11-17
+date: 2026-11-27
 ---
 
 A template hole is not a copy. It is a reusable strategic idea: a particular relationship among hazards, angles, contours, and what the golfer can see. C. B. Macdonald began the practice after studying the British holes he most admired, and Seth Raynor and Charles Banks carried it much further. Macdonald set out the thinking in _Scotland's Gift: Golf_ (1928), which the [hickory-era writing survey](/notes/hickory-era-golf-writing-survey/) counts among the foundational American books on the game.

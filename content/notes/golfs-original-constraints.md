@@ -1,7 +1,7 @@
 ---
 title: "Golf's Original Constraints"
 description: "Early golf's rules and tools created difficulty and richness, while modern innovations erode the game's vernacular origins."
-date: 2026-07-15
+date: 2026-01-23
 ---
 
 The original innovations of golf were constraints discovered, not constraints removed. A few men on common ground at Leith or Bruntsfield or Musselburgh agreed among themselves what would count as a hole, what would count as a stroke, what would count as a hazard, what would count as winning—and the agreement was the game. [The Honourable Company](/notes/honourable-company-of-edinburgh-golfers-history/)'s [thirteen Articles of 1744](/notes/rules-of-golf-1744/) are barely two pages long and read like a treaty among neighbors: play the ball as it lies, do not change the ball you started the hole with, the party farthest from the hole plays first. They do not solve problems; they create them. They take an open field and impose just enough structure that walking across it with a stick becomes interesting.

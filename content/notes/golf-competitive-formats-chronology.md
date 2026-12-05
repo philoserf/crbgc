@@ -1,7 +1,7 @@
 ---
 title: "Golf Competitive Formats Chronology"
 description: "Eight golf formats from match play to skins, ordered by historical origin with key dates and defining rules."
-date: 2026-08-26
+date: 2026-06-05
 ---
 
 Match play  

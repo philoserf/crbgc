@@ -1,7 +1,7 @@
 ---
 title: "Modernization's Corruption of Golf"
 description: "Argues that steel shafts, carts, television, residential development, and the equipment arms race have eroded golf's essential character."
-date: 2026-08-29
+date: 2026-06-26
 ---
 
 [Steel](/notes/golfs-transition-from-hickory-to-steel-shafts/) killed the first thing. Hickory was a living material—cut from a tree, varying piece by piece, asking the player to know his own clubs the way a violinist knows his instrument; no two drivers were quite the same and the swing was a negotiation with the wood in your hands. Replacing it with a tube of extruded steel turned the club into an appliance and the stroke into a repeatable industrial process. Graphite finished the job. The modern driver is engineered to forgive—engineered to require nothing of its owner—and the loss of any requirement is the loss of the relationship.

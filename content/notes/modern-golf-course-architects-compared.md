@@ -1,7 +1,7 @@
 ---
 title: "Modern Golf Course Architects Compared"
 description: "Contrasts Dye, Fazio, Nicklaus, and Palmer with Coore-Crenshaw and Doak across earthmoving, strategy, and design philosophy."
-date: 2026-09-03
+date: 2026-07-31
 ---
 
 Golf course architecture since roughly 1960 splits along one dominant fault line, and these six names sit at recognizable points on it: how much you move the earth, and whether the strategy comes from the land or gets imposed on it. Pete Dye is the hinge the whole modern story turns on, because both Bill Coore and Tom Doak passed through his shop before turning hard in the opposite philosophical direction.

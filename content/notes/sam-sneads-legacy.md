@@ -1,7 +1,7 @@
 ---
 title: "Sam Snead's Legacy"
 description: "Snead's swing, his majors, his longevity records, and the contested arithmetic behind 82 PGA Tour victories."
-date: 2026-09-08
+date: 2026-09-04
 ---
 
 "Slammin' Sammy" Snead was one of golf's foundational modern champions, a Virginian whose combination of prodigious length, extraordinary athleticism and the most admired natural swing in the game carried him to seven major championships and an official 82 PGA Tour victories. The number 82, now shared with Tiger Woods, is usually the first statistic attached to Snead, but it is not the best reason to remember him. His more durable distinction is that he made elite golf look physically coherent. Ben Hogan made the swing seem engineered; Byron Nelson made it repeatable; Snead made it appear to be something the human body had always known how to do. The World Golf Hall of Fame still describes his motion as an archetype of "power and grace," and more than twenty years after his death, golf instruction continues to study positions that Snead seems to have reached without needing anyone to teach them to him. ([World Golf Hall of Fame](https://worldgolfhalloffame.org/members/sam-snead.html))

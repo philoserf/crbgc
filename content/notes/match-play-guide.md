@@ -1,7 +1,7 @@
 ---
 title: "Match Play Guide"
 description: "A primer on match play—golf's original head-to-head format—covering scoring, concessions, handicaps, formats, and the strategy that sets it apart from stroke play."
-date: 2026-07-17
+date: 2026-02-06
 ---
 
 Match play is the older game. Long before anyone counted total strokes against a field, two players walked out together and contested one hole at a time—win it, lose it, or halve it, then start fresh on the next tee. Stroke play came later, a bookkeeping convenience for sorting large fields and selling the modern tournament. If you want the game closer to its original orientation, you play match play: you against a person, not against a number.

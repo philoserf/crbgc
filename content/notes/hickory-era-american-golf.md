@@ -1,7 +1,7 @@
 ---
 title: "Hickory Era American Golf"
 description: "History of American golf from the 1880s to 1935, covering key figures, clubs, tournaments, and equipment of the hickory shaft era."
-date: 2026-07-10
+date: 2025-12-19
 ---
 
 The hickory era in American golf runs from the late 1880s, when the game was reintroduced after its [early-19th-century collapse](/notes/early-american-golfs-decline/), to roughly 1935, when steel shafts had finally displaced hickory in tournament play. It opens almost as an accident. In February 1888 a Scottish-born linen merchant named John Reid laid out three holes in a cow pasture across from his house in Yonkers, played with clubs his friend Robert Lockhart had brought back from Old Tom Morris's shop in St Andrews, and within months had organized himself, Lockhart, Henry Tallmadge, and four others into the St Andrew's Golf Club. They moved twice—to an apple orchard (giving them the "Apple Tree Gang" nickname), then to Grey Oaks. Other clubs followed within two years: Shinnecock Hills on Long Island in 1891, the first incorporated American club, with a Stanford White clubhouse; The Country Club at Brookline and Newport, both taking up golf in 1893; and Macdonald's Chicago Golf Club, also 1893, the first eighteen-hole course in the country. On December 22, 1894 these five clubs formed what became the United States Golf Association, partly to settle a quarrel over which 1894 amateur championship had been the "real" national title.

@@ -1,7 +1,7 @@
 ---
 title: "Scrambles"
 description: "The Club's position on the scramble—affectionate disdain for the format, genuine respect for its everyman social availability."
-date: 2026-07-28
+date: 2026-04-24
 ---
 
 A scramble is the team format in which everyone tees off, the side picks the best ball, and all play their next from there. It is the staple of the charity outing and the corporate day, and the Club's opinion of it as _golf_ is a settled and gentle disdain.

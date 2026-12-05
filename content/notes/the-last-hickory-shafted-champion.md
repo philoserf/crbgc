@@ -1,7 +1,7 @@
 ---
 title: "The Last Hickory-Shafted Champion"
 description: "Recounts John W. Fischer's 1936 U.S. Amateur victory over Jack McLean using hickory-shafted clubs, the last such win before steel shafts fully supplanted wood, with details on the storm-plagued semifinal, decisive putts, and the 1924-1929 USGA/R&A steel-shaft legalization timeline."
-date: 2026-10-28
+date: 2026-11-13
 ---
 
 At Garden City Golf Club on Long Island, John W. "Johnny" Fischer Jr. arrived carrying clubs from golf's passing age. Their shafts were hickory. Around him, steel had become the new material of serious competition: straighter, more uniform, more durable, easier to manufacture to repeatable specifications. The argument was over. Fischer had not conceded it. He played the 1936 United States Amateur Championship with hickory.

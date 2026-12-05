@@ -1,7 +1,7 @@
 ---
 title: "Coore Crenshaw Course Portfolio"
 description: "Comprehensive list of Coore Crenshaw golf course designs, renovations, 9-hole additions, and Bill Coore's pre-partnership work."
-date: 2026-06-25
+date: 2025-09-05
 ---
 
 Drawing from the official Coore & Crenshaw portfolio page, Wikipedia's list, and recent press for 2023–2026 openings. The firm groups its work as Coore & Crenshaw original designs, 9-hole additions, renovations, plus Bill Coore's pre-partnership and solo work (he started with Pete Dye in 1972 before partnering with Crenshaw in 1986).

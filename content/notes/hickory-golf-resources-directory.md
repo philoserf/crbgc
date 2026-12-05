@@ -1,7 +1,7 @@
 ---
 title: "Hickory Golf Resources Directory"
 description: "Curated links to clubs, makers, collectors, and event orgs for hickory golf equipment and play."
-date: 2026-07-06
+date: 2025-11-21
 ---
 
 - [Society of Hickory Golfers](/notes/society-of-hickory-golfers-overview/)  

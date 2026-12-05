@@ -1,7 +1,7 @@
 ---
 title: "Golf's Transition from Hickory to Steel Shafts"
 description: "How steel golf shafts displaced hickory over a decade through competing governing bodies, patents, and cultural resistance."
-date: 2026-07-09
+date: 2025-12-12
 ---
 
 Golf's move away from hickory was not a single technological event but a contested negotiation among rule-makers, manufacturers, professionals, and an amateur establishment whose authority rested partly on the conviction that the game's traditional implements were inseparable from its character. To understand how a wooden shaft that had defined the sport for roughly a century was displaced within little more than a decade, three threads run through it: the divergent paths of the two governing bodies, the physical and economic advantages that made steel inevitable once it could be manufactured well, and the cultural theatre of resistance and disguise that accompanied the change.

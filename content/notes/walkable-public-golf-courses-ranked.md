@@ -1,7 +1,7 @@
 ---
 title: "Walkable Public Golf Courses Ranked"
 description: "Force-ranked list of top walkable public golf courses weighted by walking policy, terrain, routing, and course quality."
-date: 2026-07-22
+date: 2026-03-13
 ---
 
 Force ranking is judgmental—the top dozen are obvious; the lower half is where reasonable people will disagree. My ranking weights three factors together: walking policy (required > preferred > permitted), terrain and routing quality for walkers (green-to-tee transitions, elevation), and the underlying quality of the golf. Public access required; semi-private with reasonable guest access included.

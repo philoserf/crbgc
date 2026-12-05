@@ -1,7 +1,7 @@
 ---
 title: "Rules of Golf 1925"
 description: "Full text of the Rules of Golf as approved by the R&A in 1920 and amended in 1925, covering definitions, general rules, and medal play."
-date: 2026-06-28
+date: 2025-09-26
 ---
 
 ## Rules of Golf as Approved by the Royal and Ancient Golf Club of St. Andrews, 28 September 1920, Amended 29 September 1925

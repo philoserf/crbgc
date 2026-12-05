@@ -1,7 +1,7 @@
 ---
 title: "MacKenzie's 13 Golf Course Principles"
 description: "Alister MacKenzie's thirteen principles for an ideal golf course—strategy, variety, natural beauty, and enjoyment for every class of player."
-date: 2026-08-31
+date: 2026-07-10
 ---
 
 Alister MacKenzie set these out in "Golf Architecture" (1920). They are the closest thing the Golden Age produced to a written constitution, and nearly every argument in [the minimalist revival](/notes/minimalist-golf-architecture-school/) is a rereading of one of them.

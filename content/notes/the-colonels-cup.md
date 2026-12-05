@@ -1,7 +1,7 @@
 ---
 title: "The Colonel's Cup"
 description: "The Club's season-long bogey championship, awarded for the best aggregate margin against Colonel Bogey."
-date: 2026-07-19
+date: 2026-02-20
 ---
 
 The Colonel's Cup is the Club's premier competition, and it could hardly be anything else: the bogey match is the official format, and the margin against [Colonel Bogey](/notes/colonel-bogey-and-the-bogey-competition/) is the Club's only arithmetic. The Cup simply keeps that arithmetic over a whole season.

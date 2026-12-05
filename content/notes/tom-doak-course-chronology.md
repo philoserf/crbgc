@@ -1,7 +1,7 @@
 ---
 title: "Tom Doak Course Chronology"
 description: "Chronological list of all 18-hole original Tom Doak / Renaissance Golf Design courses from 1989 to 2026."
-date: 2026-06-24
+date: 2025-08-29
 ---
 
 The official Renaissance Golf Design site list stops at 2018, but Doak has completed several major courses since.

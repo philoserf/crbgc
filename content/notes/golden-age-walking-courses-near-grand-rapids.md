@@ -1,7 +1,7 @@
 ---
 title: "Golden Age Walking Courses Near Grand Rapids"
 description: "Force-ranked list of minimalist/Golden Age walking courses within ~6 hours of Grand Rapids, with drive times and ferry logistics."
-date: 2026-07-21
+date: 2026-03-06
 ---
 
 Force-ranked, within roughly a six-hour drive of Grand Rapids, prioritizing the [minimalist / Golden Age school](/notes/minimalist-golf-architecture-school/) and weighting walking policy alongside design quality, as in the national ranking at [Walkable Public Golf Courses Ranked](/notes/walkable-public-golf-courses-ranked/):

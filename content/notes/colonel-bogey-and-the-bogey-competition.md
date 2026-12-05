@@ -1,7 +1,7 @@
 ---
 title: "Colonel Bogey and the Bogey Competition"
 description: "How the 1890s ground score became Colonel Bogey, how bogey drifted from good score to one over par, and why the C&RBGC plays match play against him."
-date: 2026-07-20
+date: 2026-02-27
 ---
 
 Before par, there was bogey—and bogey was not a number on a card but an opponent. The C&RBGC's official format, match play against Colonel Bogey, is not an invention; it is a revival of how ordinary club golf was scored in the 1890s, and the Colonel himself has a service record.

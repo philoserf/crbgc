@@ -1,7 +1,7 @@
 ---
 title: "Golf Course Design Principles"
 description: "Eight principles prioritizing playability, walkability, pace, and simplicity in golf course design."
-date: 2026-09-02
+date: 2026-07-24
 ---
 
 A course that provides engaging puzzles to solve beats one which does not.  

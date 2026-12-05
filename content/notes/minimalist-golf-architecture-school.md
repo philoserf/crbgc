@@ -1,7 +1,7 @@
 ---
 title: "Minimalist Golf Architecture School"
 description: "Genealogy of minimalist and Golden Age revival golf architects from Pete Dye through Doak, Coore, Hanse, and their protégés."
-date: 2026-07-14
+date: 2026-01-16
 ---
 
 The minimalist and Golden Age revival lineage that runs from Pete Dye through [Doak](/notes/tom-doak-course-chronology/), [Coore](/notes/coore-crenshaw-course-portfolio/), and [Hanse](/notes/hanse-golf-course-design-portfolio/), then to their protégés. The names worth adding fall into a few groups.

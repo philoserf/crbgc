@@ -1,7 +1,7 @@
 ---
 title: "Solo Golf Book Review"
 description: "Gary Belsky's 2026 book argues solo golf rounds are the game's purest form, reviewed for its merits and overreach."
-date: 2026-09-13
+date: 2026-10-09
 ---
 
 Solo Golf: The Zen of Playing Alone and How It Can Transform Your Game is a slim argument wearing a gift book's clothes. Published by Workman on May 5, 2026, at 160 pages, written by Gary Belsky, former editor in chief of ESPN The Magazine and a New York Times bestselling author, it makes the case that the round played alone—the onesome, golf's most institutionally disrespected configuration—is not a consolation prize but the game's purest form. The book is organized in three movements: The Mystical, meditative essays on the mental benefits of solo play; The Experimental, which treats the solo round as a laboratory for skill development; and The Practical, covering booking strategy and etiquette for the unaccompanied player, closing with a final chapter set on the UNM Championship Course. The packaging—heavy photography, sidebars, quotes from the greats—signals impulse purchase at the pro shop counter; the argument inside is more interesting than the format suggests.

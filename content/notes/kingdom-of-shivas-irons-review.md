@@ -1,7 +1,7 @@
 ---
 title: "Kingdom of Shivas Irons Review"
 description: "Compares Michael Murphy's 1997 sequel to Golf in the Kingdom—deeper mysticism, lesser mark on golf literature."
-date: 2026-09-12
+date: 2026-10-02
 ---
 
 "The Kingdom of Shivas Irons" (1997) is a worthy sequel that never escapes the book it follows. Michael Murphy's "Golf in the Kingdom" (1972) had the advantage of arriving first, into a culture that had not yet heard the argument; the sequel extends the same blend of mystical golf narrative, philosophy and human potential into a market where the territory had already been well worked.

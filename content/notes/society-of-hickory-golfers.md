@@ -1,7 +1,7 @@
 ---
 title: "Society of Hickory Golfers"
 description: "Kindred-club note on the Society of Hickory Golfers — the take-the-bit-seriously society closest to the C&RBGC's own register."
-date: 2026-07-03
+date: 2025-10-31
 ---
 
 Of all the clubs we count as kin, the [Society of Hickory Golfers](https://www.hickorygolfers.com/) shares our register most exactly. It is a volunteer society of a few hundred members that has appointed itself the closest thing American hickory golf has to a governing body, and then governs by consent rather than command—writing equipment and tournament guidelines that most playing groups adopt because they are good, not because anyone is obliged to. To bind yourself voluntarily to a set of standards, in earnest, over a game played for pleasure, is the same move the C&RBGC made when it adopted _Robert's Rules_. We recognize the gesture.

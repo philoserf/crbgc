@@ -1,7 +1,7 @@
 ---
 title: "Hanse Golf Course Design Portfolio"
 description: "Comprehensive catalog of Gil Hanse's original designs, restorations, and renovations from 1992 to present."
-date: 2026-06-26
+date: 2025-09-12
 ---
 
 Hanse Golf Course Design (Gil Hanse with longtime partner Jim Wagner since 1995) classifies its work in three categories: original designs, restorations, and renovations. The combined catalog below is compiled from the firm's own project pages, Wikipedia, and recent press; restorations dominate the workload, and a handful of recent / in-progress jobs are noted.

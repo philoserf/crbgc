@@ -1,7 +1,7 @@
 ---
 title: "Designing a Golf Ladder League"
 description: "A blueprint for a simple, low-bureaucracy golf league using a challenge ladder, handicapped match play, and a season-ending playoff."
-date: 2026-07-31
+date: 2026-05-15
 ---
 
 Design it around one principle: make it easy to participate, easy to understand, and hard for the league to stall.
