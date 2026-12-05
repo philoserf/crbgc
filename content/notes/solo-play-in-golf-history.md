@@ -1,7 +1,7 @@
 ---
 title: "Solo Play in Golf History"
 description: "Traces how solo golf evolved from unregulated origins on Scottish links to a persistent but non-default form of play."
-date: 2026-09-14
+date: 2026-10-16
 ---
 
 Golf began on the eastern coast of Scotland on open links land where the game was, at first, largely unregulated. A player needed only a ball, a stick, and ground to cross, and so the early game was solitary or loosely social. A person might walk the dunes alone, driving a ball toward a distant target and following it, or fall in casually with whoever happened to be on the same ground. There were no fixed numbers and no required partners. The links were common terrain, and golf moved across them in whatever form circumstance allowed.

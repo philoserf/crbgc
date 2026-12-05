@@ -1,7 +1,7 @@
 ---
 title: "Rules of Golf 1891"
 description: "The 1891 R&A rules covering stroke play, teeing, hazards, ball handling, and match format."
-date: 2026-06-29
+date: 2025-10-03
 ---
 
 ## Rules for the Game of Golf as it is Played by the Royal and Ancient Golf Club of St. Andrews over Their Links, 29 September 1891

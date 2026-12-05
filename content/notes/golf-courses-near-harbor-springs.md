@@ -1,7 +1,7 @@
 ---
 title: "Golf Courses Near Harbor Springs"
 description: "A ranked comparison of the Harbor Springs–area courses in Michigan's northwest Lower Peninsula."
-date: 2026-09-06
+date: 2026-08-21
 ---
 
 Harbor Springs sits in one of Michigan's unusually dense golf regions; the local tourism bureau notes that Golf Magazine has ranked the Petoskey area No. 2 nationally for concentrated golf quality. For an autumn trip the right move is to narrow the choices rather than chase the biggest names.

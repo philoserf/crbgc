@@ -1,7 +1,7 @@
 ---
 title: "Essential Golf Architecture Books"
 description: "Ten essential books on golf course design, from the Golden Age treatises to the modern minimalist accounts."
-date: 2026-09-01
+date: 2026-07-17
 ---
 
 Ten books that between them cover the ground: the British origins, the Golden Age treatises written by the architects themselves, and the modern accounts that recovered them.

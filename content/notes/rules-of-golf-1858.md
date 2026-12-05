@@ -1,7 +1,7 @@
 ---
 title: "Rules of Golf 1858"
 description: "The 1858 Royal and Ancient Golf Club of St. Andrews rules covering play, teeing, hazards, and ball handling."
-date: 2026-06-30
+date: 2025-10-10
 ---
 
 ## Rules for the Game of Golf as it is Played by the Royal and Ancient Golf Club of St. Andrews over Their Links, May 1858

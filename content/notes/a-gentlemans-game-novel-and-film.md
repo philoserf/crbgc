@@ -1,7 +1,7 @@
 ---
 title: "A Gentleman's Game Novel and Film"
 description: "Tom Coyne's 2001 novel and its little-seen film adaptation dissect country-club hypocrisy through a caddie's coming-of-age."
-date: 2026-09-11
+date: 2026-09-25
 ---
 
 A Gentleman's Game is Tom Coyne's debut novel, published in 2001 and adapted the following year into a little-seen film of the same name. (An unrelated Greg Rucka spy thriller shares the title; the golf book is what is meant here.) The story follows Timmy Price, a boy of about thirteen whose father, a member of an exclusive Delaware country club, installs him as a caddie there partly as a lesson in humility. Timmy proves a natural at the game and an uneasy witness to the men who play it: the members whose conduct is the antithesis of the honor they claim as they lie, steal, and cheat at the sport they call a gentleman's game. The book's darkest thread runs beneath that hypocrisy—a working-class caddie, Jamie, is molested by a powerful member who then leverages the club's stocking of judges, a district attorney, and a congressman to keep it buried. The title is ironic by design, and that irony is the whole engine of the thing: golf's etiquette mythology set against the ungentlemanly people who invoke it.

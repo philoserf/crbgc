@@ -1,7 +1,7 @@
 ---
 title: "Understanding Golf Match-Play Scoring"
 description: 'How to read a match-play result: why "3 & 2" states a lead in holes rather than a total in strokes.'
-date: 2026-08-27
+date: 2026-06-12
 ---
 
 In golf match play, you are not trying to shoot the lowest total score for the round. You are trying to win more individual holes than your opponent.

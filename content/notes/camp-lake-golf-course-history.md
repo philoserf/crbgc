@@ -1,7 +1,7 @@
 ---
 title: "Camp Lake Golf Course History"
 description: "Traces the golf course on the west shore of Camp Lake from Charley Broman's eighteen holes in 1930 to the nine held by Moose Lodge No. 50 today."
-date: 2026-09-05
+date: 2026-08-14
 ---
 
 The nine-hole course that Grand Rapids–Sparta Moose Lodge No. 50 operates at 11510 North Division Avenue, near Camp Lake in Algoma Township north of Grand Rapids,[^1] is older and more complicated than the golf directories say. It is the surviving half of an eighteen-hole resort course that Charles E. "Charley" Broman had running by 1930. What follows is what the contemporary record supports, and where it stops.

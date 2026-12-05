@@ -1,7 +1,7 @@
 ---
 title: "Golf Match-Play Tournament Structure"
 description: "How match play scales up into tournaments—brackets, stroke-play qualifying, pool play, and the team points of the Ryder Cup."
-date: 2026-08-28
+date: 2026-06-19
 ---
 
 A match-play tournament is usually a bracket tournament built out of individual match-play rounds.

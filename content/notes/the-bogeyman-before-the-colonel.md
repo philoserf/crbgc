@@ -1,7 +1,7 @@
 ---
 title: "The Bogeyman Before the Colonel"
 description: "The nursery figure behind the word in the Club's name: a shapeless threat summoned to make children behave, found in nearly every culture, later borrowed by golfers who needed a name for an opponent who never missed."
-date: 2026-11-16
+date: 2026-11-20
 ---
 
 The Club carries the bogeyman in its name, and golf knows him mostly as [Colonel Bogey](/notes/colonel-bogey-and-the-bogey-competition/), the phantom who plays bogey on every hole. But the Colonel is a late commission. Long before the Great Yarmouth golfers borrowed him around 1890, the bogeyman lived in the nursery, and what he was there explains why the borrowing worked.

@@ -1,7 +1,7 @@
 ---
 title: "Hickory Golf Starter Guide"
 description: "Step-by-step guide to buying first hickory clubs, balls, and joining play organizations with a minimal viable setup."
-date: 2026-07-07
+date: 2025-11-28
 ---
 
 Before anything else, pick your truth level. Playable modern hickory gives you consistency, durability, and an easy entry—the recommended starting point. Authentic or collector hickory gives you historical accuracy at the cost of variability and fragility. Most people start with the first and drift toward the second.

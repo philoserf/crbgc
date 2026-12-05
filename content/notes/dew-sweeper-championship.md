@@ -1,7 +1,7 @@
 ---
 title: "Dew Sweeper Championship"
 description: "The Club's sunrise tournament near the summer solstice—a championship that filters for devotion rather than skill."
-date: 2026-07-25
+date: 2026-04-03
 ---
 
 A dew sweeper is the golfer in the first group out, walking before the maintenance crew, leaving tracks across a course that still belongs to no one. The Dew Sweeper Championship makes a tournament of that hour. It is contested at first light near the summer solstice, when dawn comes earliest and the longest day rewards anyone willing to meet it—tee times that begin in the half-dark, shoes soaked through by the second hole, the course wholly to ourselves.

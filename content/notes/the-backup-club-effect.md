@@ -1,7 +1,7 @@
 ---
 title: "The Backup Club Effect"
 description: "How golfers cycle between clubs via selective memory, and what that reveals about a general bias toward the absent tool over the present one."
-date: 2026-09-15
+date: 2026-10-23
 ---
 
 The backup club enjoys one profound advantage: it is not currently disappointing us.

@@ -1,7 +1,7 @@
 ---
 title: "Roger Hill Hickory Golf Profile"
 description: "Profile of Roger Hill: Grand Rapids photographer turned hickory golfer, SoHG co-founder, and Michigan Hickory Tour commissioner."
-date: 2026-07-02
+date: 2025-10-24
 ---
 
 Roger Hill came to golf late and to hickory golf almost by accident, and ended up helping build the institutions that govern the modern game's oldest form of play. Through his late thirties the Grand Rapids commercial photographer would have named hockey, tennis, cross-country skiing, and fly-fishing as his sports. A client trip changed that: a furniture manufacturer booked Hill and his assistant, Ralph Livingston III, for the Furniture Market in High Point, North Carolina, talked the two non-golfers into trying the game, and the pair spent the drives home through golf-course country playing as many evening holes as the light allowed. The conversion to hickory came through his wife, Chris, who gave him three wood-shafted clubs for their anniversary—intending them as den decorations. Hill took them to the studio for show-and-tell instead, and after trips with Livingston to the Golf Collectors Society shows in Dayton and Ypsilanti, both men were collecting and playing in earnest.

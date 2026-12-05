@@ -1,7 +1,7 @@
 ---
 title: "History of Public Golf in America"
 description: "Traces the rise of American public golf from 1895's Van Cortlandt course through WPA expansion, desegregation, and postwar growth."
-date: 2026-07-16
+date: 2026-01-30
 ---
 
 Public golf in America began almost as a fluke and grew into the dominant form of the game. The Van Cortlandt Golf Course in the Bronx opened on 6 July 1895 as the first public municipal golf course in the United States, only seven years after [John Reid's Apple Tree Gang](/notes/hickory-era-american-golf/) had organized St Andrew's of Yonkers. A group of Riverdale businessmen who had tried and failed to assemble enough private land for a club had petitioned James A. Roosevelt of the Parks Board for permission to lay out a course on city land; the city agreed on the condition that it be open to all, with the Mosholu Golf Club retaining only two afternoons a week. The original 2,561-yard nine-hole layout cost \$624.80, the club expanded it to eighteen holes by 1899 (with a clubhouse following in 1902), and traffic overran it almost immediately: it drew 700 golfers on a single weekend within its first decade. The country's first public golf tournament took place there in 1896, and Babe Ruth, Jackie Robinson, Willie Mays, Joe Louis, and the Three Stooges all played the course. The model—city-owned, architect-designed, nominally open to anyone—became the origin of an entirely different American game from the private club tradition that had founded the USGA.

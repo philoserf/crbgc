@@ -1,7 +1,7 @@
 ---
 title: "Ranking Rockford Golf Courses"
 description: "Public golf courses near Rockford, Michigan ranked against Alister MacKenzie's thirteen design principles."
-date: 2026-08-30
+date: 2026-07-03
 ---
 
 Publicly playable golf courses within 50 straight-line miles of Rockford, Michigan, evaluated against Alister MacKenzie's 13 principles of golf-course architecture.

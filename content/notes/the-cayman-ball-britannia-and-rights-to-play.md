@@ -1,7 +1,7 @@
 ---
 title: "The Cayman Ball, Britannia, and Rights to Play"
 description: "Traces the Privy Council's 2025 ruling restoring Cayman homeowners' non-exclusive golf playing rights over the defunct Britannia course, linking it to the short-flight Cayman ball, MacGregor Golf, and the 1552 St Andrews charter precedent."
-date: 2026-09-28
+date: 2026-11-06
 ---
 
 In the mid-1980s, MacGregor Golf, in which Jack Nicklaus held a major stake, sold a golf ball engineered to fail. The Cayman ball was the same size as a standard ball at roughly half the weight, its cover studded with raised pimples where the dimples would be, so that it flew on the trajectory of a normal ball and gave out at half the distance. A full driver swing carried it about 100 to 120 yards. Around the greens it putted and chipped much like anything else. The deficiency was confined to the part of the game that consumes land.

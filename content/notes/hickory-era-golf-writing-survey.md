@@ -1,7 +1,7 @@
 ---
 title: "Hickory Era Golf Writing Survey"
 description: "Survey of literary golf writing from the hickory shaft era, covering key journalists, instructional authors, and essayists across Britain and America."
-date: 2026-09-09
+date: 2026-09-11
 ---
 
 ## Overview

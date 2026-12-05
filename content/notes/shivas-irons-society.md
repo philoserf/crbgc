@@ -1,7 +1,7 @@
 ---
 title: "Shivas Irons Society"
 description: "Kindred-club note on the Shivas Irons Society — the spirit-over-score argument made into a society, now more pilgrimage than community."
-date: 2026-07-26
+date: 2026-04-10
 ---
 
 The [Shivas Irons Society](https://shivas.org/) is the spirit-over-score argument organized into a 501(c)(3). Founded in 1992 at the U.S. Open at Pebble Beach by readers of Michael Murphy's _Golf in the Kingdom_, it exists to champion the inner game—golf as a path of mastery and personal growth rather than a card to be signed. That belief is upstream of our own: the C&RBGC's insistence that a bogey is no disgrace is a small and practical version of the Society's larger claim that the score is the least of what golf is for.

@@ -1,7 +1,7 @@
 ---
 title: "American Golf Writing, 1950–1970"
 description: "Covers the key figures, publications, and three modes of golf writing from 1950–1970, centered on Herbert Warren Wind."
-date: 2026-09-10
+date: 2026-09-18
 ---
 
 ## Overview
