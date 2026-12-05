@@ -1,7 +1,7 @@
 ---
 title: "The Caddy (1953) and the Legacy of That's Amore"
 description: "The 1953 Martin and Lewis golf comedy is remembered for introducing \"That's Amore\" and for putting Hogan, Snead, Nelson, and Boros on screen months before Hogan's greatest season."
-date: 2026-12-18
+date: 2026-12-25
 ---
 
 The Caddy is the film that gave the world "That's Amore." Paramount released it on August 10, 1953, directed by Norman Taurog and made through York Pictures, the company Dean Martin and Jerry Lewis owned. Martin plays Joe Anthony, a natural golfer with an oversized ego. Lewis plays Harvey Miller Jr., the son of a famous golf pro, who plays beautifully in private and freezes in front of a gallery. He teaches instead, takes Joe as his first pupil, and carries his bag when Joe turns to tournaments. Success goes to Joe's head, the two quarrel, and their fight on the course gets Joe disqualified. A talent agent sees the spectacle and puts them in show business.
