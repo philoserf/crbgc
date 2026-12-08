@@ -12,11 +12,11 @@ This repo is not the authoritative copy of the governance documents — they ren
 
 ## The notes
 
-The club's informal writing — essays, history surveys, course architecture — lives in `content/notes/`. It arrived from the sibling repo `../crbgc-notes/` ([philoserf/crbgc-notes](https://github.com/philoserf/crbgc-notes)), which is **no longer authoritative**: edit notes here, not there. Flowershow, the service that used to publish them, is decommissioned; no link to `crbgc-philoserf.flowershow.me` survives anywhere in this repo, and this sentence is the last mention of it. Do not add one.
+The club's informal writing — essays, history surveys, course architecture — lives in `content/notes/`, which is **written by the notes vault's `publish.py`, never by hand**. A vault note with `site: crbgc` at `status: publish` becomes a note here through a pull request that `publish.py sync` opens and `task check` gates like any other, and `sync` reconciles the whole folder (keeping `_index.md`), so a hand edit is lost at the next publish. The sibling repo `../crbgc-notes/` ([philoserf/crbgc-notes](https://github.com/philoserf/crbgc-notes)) is not authoritative either. Flowershow, the service that used to publish them, is decommissioned; no link to `crbgc-philoserf.flowershow.me` survives anywhere in this repo, and this sentence is the last mention of it. Do not add one.
 
-Notes follow the same URL discipline as every other section — the URL is the title as Hugo normalizes it, the filename is that same string, and `validate-content.html` fails the build when they disagree. They are prose rather than record, so the governance rules about amendment and minutes do not apply to them.
+Notes follow the same URL discipline as every other section — the URL is the title as Hugo normalizes it, the filename is that same string, and `validate-content.html` fails the build when they disagree. A vault note's filename is its title, so `publish.py` writes the file this discipline expects. They are prose rather than record, so the governance rules about amendment and minutes do not apply to them.
 
-Adding a note: give it a `date:` no earlier than any note it cites, and no `draft:` — the build fails a dated post without a `date:`. The dating history, both orderings, and the one known exception are in `.claude/rules/notes.md`, which loads when working under `content/notes/`.
+Notes are dated in the vault, one a Friday and no earlier than any note they cite; the build still fails a dated post without a `date:`. The dating history, both orderings, and the one known exception are in the vault note "How crbgc notes are dated".
 
 Deliberately left behind, and not to be imported without a fresh decision:
 
