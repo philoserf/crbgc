@@ -1,6 +1,6 @@
 ---
-title: "Fried Egg Golf Club"
-description: "Kindred-club note on Fried Egg Golf and its members' club — the architecture-and-municipal-golf ally of the C&RBGC's editorial side."
+title: Fried Egg Golf Club
+description: Kindred-club note on Fried Egg Golf and its members' club—the architecture-and-municipal-golf ally of the C&RBGC's editorial side.
 date: 2025-08-22
 ---
 

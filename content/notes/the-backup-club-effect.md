@@ -1,6 +1,6 @@
 ---
-title: "The Backup Club Effect"
-description: "How golfers cycle between clubs via selective memory, and what that reveals about a general bias toward the absent tool over the present one."
+title: The Backup Club Effect
+description: How golfers cycle between clubs via selective memory, and what that reveals about a general bias toward the absent tool over the present one.
 date: 2026-10-23
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "Designing a Golf Ladder League"
-description: "A blueprint for a simple, low-bureaucracy golf league using a challenge ladder, handicapped match play, and a season-ending playoff."
+title: Designing a Golf Ladder League
+description: A blueprint for a simple, low-bureaucracy golf league using a challenge ladder, handicapped match play, and a season-ending playoff.
 date: 2026-05-15
 ---
 
@@ -59,4 +59,4 @@ Simple recognition for ladder champion and playoff champion.
 
 That is enough structure to make the competition meaningful without turning the organizer into a full-time administrator.
 
-And importantly, I would regard the first season as a prototype. Write the rules so that everyone understands you are going to learn from one summer of actual behavior. Golfers will very quickly reveal which rules matter and which ones looked important only on paper.
+And I would regard the first season as a prototype. Write the rules so that everyone understands you are going to learn from one summer of actual behavior. Golfers will very quickly reveal which rules matter and which ones looked important only on paper.

@@ -1,6 +1,6 @@
 ---
-title: "Rules of Golf 1744"
-description: "The 13 original rules of golf written by the Gentlemen Golfers of Leith in 1744, with a 1758 amendment."
+title: Rules of Golf 1744
+description: The 13 original rules of golf written by the Gentlemen Golfers of Leith in 1744, with a 1758 amendment.
 date: 2025-10-17
 ---
 

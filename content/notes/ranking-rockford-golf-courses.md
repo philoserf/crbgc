@@ -1,6 +1,6 @@
 ---
-title: "Ranking Rockford Golf Courses"
-description: "Public golf courses near Rockford, Michigan ranked against Alister MacKenzie's thirteen design principles."
+title: Ranking Rockford Golf Courses
+description: Public golf courses near Rockford, Michigan ranked against Alister MacKenzie's thirteen design principles.
 date: 2026-07-03
 ---
 
@@ -12,9 +12,9 @@ For this survey, "publicly playable" means an ordinary golfer can obtain a tee t
 
 Each of MacKenzie's principles receives:
 
-- **1**—strongly embodies the principle
-- **0.5**—partially or inconsistently embodies it
-- **0**—substantially conflicts with it
+- 1—strongly embodies the principle
+- 0.5—partially or inconsistently embodies it
+- 0—substantially conflicts with it
 
 Maximum score: **13**
 
@@ -65,9 +65,9 @@ Principle 13, concerning a course being "equally good during winter and summer,"
 
 Diamond Springs is the clearest expression of MacKenzie's philosophy in the Rockford region despite having no direct connection to MacKenzie.
 
-Mike DeVries and Kris Shumaker routed the course across natural rises, eskers and a ravine with remarkably little artificial construction. Natural terrain determines the strategy. Fairways provide room while making position matter. Approaches vary substantially. The course is easily walked, and its restrained maintenance complements rather than overwhelms the architecture.
+Mike DeVries and Kris Shumaker routed the course across natural rises, eskers and a ravine with little artificial construction. Natural terrain determines the strategy. Fairways provide room while making position matter. Approaches vary substantially. The course is easily walked, and its restrained maintenance complements rather than overwhelms the architecture.
 
-Most importantly, difficulty comes primarily from choices rather than punishment.
+Above all, difficulty comes primarily from choices rather than punishment.
 
 Diamond Springs sets the provisional benchmark for the region.
 
@@ -97,7 +97,7 @@ Approximately 110 feet of elevation change and remnants of the property's mining
 
 Its most important MacKenzie weakness is blindness. Several shots obscure their destination or landing area. MacKenzie explicitly opposed excessive blindness, particularly on approaches.
 
-Otherwise, Mines scores remarkably well.
+Otherwise, Mines scores well.
 
 ### 5. The Meadows—10.5/13
 

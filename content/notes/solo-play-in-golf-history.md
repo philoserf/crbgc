@@ -1,6 +1,6 @@
 ---
-title: "Solo Play in Golf History"
-description: "Traces how solo golf evolved from unregulated origins on Scottish links to a persistent but non-default form of play."
+title: Solo Play in Golf History
+description: Traces how solo golf evolved from unregulated origins on Scottish links to a persistent but non-default form of play.
 date: 2026-10-16
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "Golf Courses Near Harbor Springs"
-description: "A ranked comparison of the Harbor Springs–area courses in Michigan's northwest Lower Peninsula."
+title: Golf Courses Near Harbor Springs
+description: A ranked comparison of the Harbor Springs–area courses in Michigan's northwest Lower Peninsula.
 date: 2026-08-21
 ---
 

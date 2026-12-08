@@ -1,6 +1,6 @@
 ---
-title: "How to Calculate Your Golf Anti-Handicap"
-description: "The anti-handicap averages the worst eight of a golfer's last 20 score differentials, the Handicap Index run in reverse; the gap between the two measures how steady a player is."
+title: How to Calculate Your Golf Anti-Handicap
+description: The anti-handicap averages the worst eight of a golfer's last 20 score differentials, the Handicap Index run in reverse; the gap between the two measures how steady a player is.
 date: 2026-12-18
 ---
 

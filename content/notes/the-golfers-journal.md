@@ -1,6 +1,6 @@
 ---
-title: "The Golfer's Journal"
-description: "Note on The Golfer's Journal — the member-supported quarterly of long-form golf writing and photography, and its Broken Tee Society community."
+title: The Golfer's Journal
+description: Note on The Golfer's Journal—the member-supported quarterly of long-form golf writing and photography, and its Broken Tee Society community.
 date: 2025-08-15
 ---
 

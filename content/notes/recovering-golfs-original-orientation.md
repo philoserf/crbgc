@@ -1,6 +1,6 @@
 ---
-title: "Recovering Golf's Original Orientation"
-description: "Argues that golf has drifted from its roots and outlines practical ways to recover its original spirit of walking, simplicity, and connection."
+title: Recovering Golf's Original Orientation
+description: Argues that golf has drifted from its roots and outlines practical ways to recover its original spirit of walking, simplicity, and connection.
 date: 2026-02-13
 ---
 

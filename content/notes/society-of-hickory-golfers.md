@@ -1,6 +1,6 @@
 ---
-title: "Society of Hickory Golfers"
-description: "Kindred-club note on the Society of Hickory Golfers — the take-the-bit-seriously society closest to the C&RBGC's own register."
+title: Society of Hickory Golfers
+description: Kindred-club note on the Society of Hickory Golfers—the take-the-bit-seriously society closest to the C&RBGC's own register.
 date: 2025-10-31
 ---
 

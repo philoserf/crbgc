@@ -1,6 +1,6 @@
 ---
-title: "Dream Golf and Cabot Portfolio"
-description: "Complete property listing for Mike Keiser's Dream Golf and Cabot Collection, including courses, architects, and dates."
+title: Dream Golf and Cabot Portfolio
+description: Complete property listing for Mike Keiser's Dream Golf and Cabot Collection, including courses, architects, and dates.
 date: 2025-09-19
 ---
 

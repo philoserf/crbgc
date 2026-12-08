@@ -1,6 +1,6 @@
 ---
-title: "History of Public Golf in America"
-description: "Traces the rise of American public golf from 1895's Van Cortlandt course through WPA expansion, desegregation, and postwar growth."
+title: History of Public Golf in America
+description: Traces the rise of American public golf from 1895's Van Cortlandt course through WPA expansion, desegregation, and postwar growth.
 date: 2026-01-30
 ---
 

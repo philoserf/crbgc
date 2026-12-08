@@ -1,6 +1,6 @@
 ---
-title: "Founders' Day"
-description: "The Club's annual tribute to Mark Ayers and Dean Chase, and to the founding conviction that a bogey is an honest result."
+title: Founders' Day
+description: The Club's annual tribute to Mark Ayers and Dean Chase, and to the founding conviction that a bogey is an honest result.
 date: 2026-03-27
 ---
 

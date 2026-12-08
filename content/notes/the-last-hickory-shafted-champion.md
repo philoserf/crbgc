@@ -1,6 +1,6 @@
 ---
-title: "The Last Hickory-Shafted Champion"
-description: "Recounts John W. Fischer's 1936 U.S. Amateur victory over Jack McLean using hickory-shafted clubs, the last such win before steel shafts fully supplanted wood, with details on the storm-plagued semifinal, decisive putts, and the 1924-1929 USGA/R&A steel-shaft legalization timeline."
+title: The Last Hickory-Shafted Champion
+description: Recounts John W. Fischer's 1936 U.S. Amateur victory over Jack McLean using hickory-shafted clubs, the last such win before steel shafts fully supplanted wood, with details on the storm-plagued semifinal, decisive putts, and the 1924-1929 USGA/R&A steel-shaft legalization timeline.
 date: 2026-11-13
 ---
 

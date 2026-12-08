@@ -1,6 +1,6 @@
 ---
-title: "Shivas Irons Society"
-description: "Kindred-club note on the Shivas Irons Society — the spirit-over-score argument made into a society, now more pilgrimage than community."
+title: Shivas Irons Society
+description: Kindred-club note on the Shivas Irons Society—the spirit-over-score argument made into a society, now more pilgrimage than community.
 date: 2026-04-10
 ---
 

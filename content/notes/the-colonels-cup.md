@@ -1,6 +1,6 @@
 ---
-title: "The Colonel's Cup"
-description: "The Club's season-long bogey championship, awarded for the best aggregate margin against Colonel Bogey."
+title: The Colonel's Cup
+description: The Club's season-long bogey championship, awarded for the best aggregate margin against Colonel Bogey.
 date: 2026-02-20
 ---
 

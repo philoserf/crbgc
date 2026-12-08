@@ -1,5 +1,5 @@
 ---
-title: "The Bogeyman Before the Colonel"
+title: The Bogeyman Before the Colonel
 description: "The nursery figure behind the word in the Club's name: a shapeless threat summoned to make children behave, found in nearly every culture, later borrowed by golfers who needed a name for an opponent who never missed."
 date: 2026-11-20
 ---

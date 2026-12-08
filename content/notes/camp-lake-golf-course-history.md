@@ -1,6 +1,6 @@
 ---
-title: "Camp Lake Golf Course History"
-description: "Traces the golf course on the west shore of Camp Lake from Charley Broman's eighteen holes in 1930 to the nine held by Moose Lodge No. 50 today."
+title: Camp Lake Golf Course History
+description: Traces the golf course on the west shore of Camp Lake from Charley Broman's eighteen holes in 1930 to the nine held by Moose Lodge No. 50 today.
 date: 2026-08-14
 ---
 

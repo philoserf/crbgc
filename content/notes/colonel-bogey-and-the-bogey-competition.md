@@ -1,6 +1,6 @@
 ---
-title: "Colonel Bogey and the Bogey Competition"
-description: "How the 1890s ground score became Colonel Bogey, how bogey drifted from good score to one over par, and why the C&RBGC plays match play against him."
+title: Colonel Bogey and the Bogey Competition
+description: How the 1890s ground score became Colonel Bogey, how bogey drifted from good score to one over par, and why the C&RBGC plays match play against him.
 date: 2026-02-27
 ---
 

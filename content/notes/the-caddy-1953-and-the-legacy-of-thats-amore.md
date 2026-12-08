@@ -1,6 +1,6 @@
 ---
-title: "The Caddy (1953) and the Legacy of That's Amore"
-description: "The 1953 Martin and Lewis golf comedy is remembered for introducing \"That's Amore\" and for putting Hogan, Snead, Nelson, and Boros on screen months before Hogan's greatest season."
+title: The Caddy (1953) and the Legacy of That's Amore
+description: The 1953 Martin and Lewis golf comedy is remembered for introducing "That's Amore" and for putting Hogan, Snead, Nelson, and Boros on screen months before Hogan's greatest season.
 date: 2026-12-25
 ---
 

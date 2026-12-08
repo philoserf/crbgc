@@ -1,5 +1,5 @@
 ---
-title: "A Simulator Curriculum in Golf Architecture"
+title: A Simulator Curriculum in Golf Architecture
 description: "A winter simulator curriculum in modern golf architecture: twelve courses by Tom Doak, David Kidd, Coore & Crenshaw, and Mike DeVries, each played ten times from different tees."
 date: 2026-12-11
 ---

@@ -1,6 +1,6 @@
 ---
-title: "Random Golf Club"
-description: "Kindred-club note on the Random Golf Club — the populist 'room for everyone' community the C&RBGC counts as its on-ramp cousin."
+title: Random Golf Club
+description: Kindred-club note on the Random Golf Club—the populist 'room for everyone' community the C&RBGC counts as its on-ramp cousin.
 date: 2026-05-01
 ---
 

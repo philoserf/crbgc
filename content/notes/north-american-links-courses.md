@@ -1,6 +1,6 @@
 ---
-title: "North American Links Courses"
-description: "Links-style golf courses across North America, listed with their city and state or province."
+title: North American Links Courses
+description: Links-style golf courses across North America, listed with their city and state or province.
 date: 2026-08-07
 ---
 

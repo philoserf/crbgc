@@ -1,6 +1,6 @@
 ---
-title: "Match Play Guide"
-description: "A primer on match play—golf's original head-to-head format—covering scoring, concessions, handicaps, formats, and the strategy that sets it apart from stroke play."
+title: Match Play Guide
+description: A primer on match play—golf's original head-to-head format—covering scoring, concessions, handicaps, formats, and the strategy that sets it apart from stroke play.
 date: 2026-02-06
 ---
 
@@ -26,9 +26,9 @@ At any time you may concede your opponent's next stroke, a hole, or the entire m
 
 Two things to remember: a concession, once made, cannot be declined or withdrawn, and you never have to hole out in match play. Concede generously but deliberately—conceding a three-footer early can plant the thought that you will give the next one too, and then you don't.
 
-## Order of play and the honour
+## Order of play and the honor
 
-The draw or agreement settles the honour on the first tee; after that, the winner of the previous hole tees off first. Through the green and on the putting surface, the player whose ball is farther from the hole—the player "away"—plays first.
+The draw or agreement settles the honor on the first tee; after that, the winner of the previous hole tees off first. Through the green and on the putting surface, the player whose ball is farther from the hole—the player "away"—plays first.
 
 Order matters more here than in stroke play because there is a remedy for getting it wrong: if your opponent plays out of turn, you may cancel the stroke and require them to replay it in the correct order. Most of the time you will simply play on, but the option is yours.
 
@@ -50,10 +50,10 @@ Handicap allowances vary by format and by what the committee sets—singles is t
 
 ## The formats
 
-- **Singles**—one against one, the purest version.
-- **Foursomes** (alternate shot)—two-player sides share one ball, alternating shots, with players alternating the tee on odd and even holes. Demanding and intimate; you live with your partner's misses and they with yours.
-- **Four-ball** (better ball)—each of the four plays their own ball, and each side counts its lower score on the hole. More forgiving, because either partner can carry a hole.
-- **Greensomes** and other hybrids—both partners drive, then choose one ball and alternate in; a gentler cousin of foursomes.[^1]
+- Singles—one against one, the purest version.
+- Foursomes (alternate shot)—two-player sides share one ball, alternating shots, with players alternating the tee on odd and even holes. Demanding and intimate; you live with your partner's misses and they with yours.
+- Four-ball (better ball)—each of the four plays their own ball, and each side counts its lower score on the hole. More forgiving, because either partner can carry a hole.
+- Greensomes and other hybrids—both partners drive, then choose one ball and alternate in; a gentler cousin of foursomes.[^1]
 
 The Ryder Cup template—foursomes, four-ball, then singles—is the classic way to build a team event out of these pieces.
 

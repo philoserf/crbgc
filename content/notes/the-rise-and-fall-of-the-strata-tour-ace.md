@@ -1,6 +1,6 @@
 ---
-title: "The Rise and Fall of the Strata Tour Ace"
-description: "The ball behind a hole in one and Jim Furyk's 2003 U.S. Open, from Spalding's premium bid to KKR's debt, Top-Flite's bankruptcy, and Callaway's purchase."
+title: The Rise and Fall of the Strata Tour Ace
+description: The ball behind a hole in one and Jim Furyk's 2003 U.S. Open, from Spalding's premium bid to KKR's debt, Top-Flite's bankruptcy, and Callaway's purchase.
 date: 2026-12-04
 ---
 

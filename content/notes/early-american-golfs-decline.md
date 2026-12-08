@@ -1,6 +1,6 @@
 ---
-title: "Early American Golf's Decline"
-description: "How colonial-era golf clubs in Charleston and Savannah faded after 1811, leaving a 70-year gap before the sport revived."
+title: Early American Golf's Decline
+description: How colonial-era golf clubs in Charleston and Savannah faded after 1811, leaving a 70-year gap before the sport revived.
 date: 2025-12-26
 ---
 
@@ -10,4 +10,4 @@ Conditions of play were rudimentary. Harleston Green was a rough rectangle also 
 
 Then the game simply stopped. After the War of 1812, golf's popularity in America declined for several decades; it did not resurface until isolated outposts appeared at Estes Park, Colorado in 1875, Burlington, Iowa in 1883, Oakhurst, West Virginia in 1884, and Foxburg, Pennsylvania in 1885. The reasons were partly economic—the disruption of Anglo-American trade and the collapse of the merchant networks that had imported both equipment and players—and partly demographic: golf had never moved beyond its narrow Scottish enclave to become a native American pastime the way cricket briefly did, or baseball would. The Regency was thus the final phase of a first wave that effectively ended around 1811-1815 in Savannah and Charleston, leaving roughly a seventy-year gap before the second importation succeeded.
 
-The continuous American game traces only to that later revival: [John Reid's apple-tree foursome](/notes/hickory-era-american-golf/) and the founding of St Andrew's Golf Club in Yonkers in 1888, Shinnecock Hills, Newport, The Country Club at Brookline, and Chicago Golf Club following in the early 1890s, and the United States Golf Association forming in 1894. So while [Scottish gentlemen in the 1810s](/notes/scottish-golf-in-the-regency-era/) were grumbling about stymie rulings, financial difficulties, and overcrowded links, their counterparts in Charleston and Savannah were quietly putting their clubs away for the better part of a century.
+The continuous American game traces only to that later revival: [John Reid's apple-tree foursome](/notes/hickory-era-american-golf/) and the founding of St Andrew's Golf Club in Yonkers in 1888, Shinnecock Hills, Newport, The Country Club at Brookline, and Chicago Golf Club following in the early 1890s, and the United States Golf Association forming in 1894. So while [Scottish gentlemen in the 1810s](/notes/scottish-golf-in-the-regency-era/) were grumbling about stymie rulings, financial difficulties, and overcrowded links, their counterparts in Charleston and Savannah were putting their clubs away for the better part of a century.

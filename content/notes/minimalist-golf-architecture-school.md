@@ -1,6 +1,6 @@
 ---
-title: "Minimalist Golf Architecture School"
-description: "Genealogy of minimalist and Golden Age revival golf architects from Pete Dye through Doak, Coore, Hanse, and their protégés."
+title: Minimalist Golf Architecture School
+description: Genealogy of minimalist and Golden Age revival golf architects from Pete Dye through Doak, Coore, Hanse, and their protégés.
 date: 2026-01-16
 ---
 

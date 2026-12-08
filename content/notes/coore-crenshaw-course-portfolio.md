@@ -1,6 +1,6 @@
 ---
-title: "Coore Crenshaw Course Portfolio"
-description: "Comprehensive list of Coore Crenshaw golf course designs, renovations, 9-hole additions, and Bill Coore's pre-partnership work."
+title: Coore Crenshaw Course Portfolio
+description: Comprehensive list of Coore Crenshaw golf course designs, renovations, 9-hole additions, and Bill Coore's pre-partnership work.
 date: 2025-09-05
 ---
 

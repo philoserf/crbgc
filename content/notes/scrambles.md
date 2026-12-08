@@ -1,6 +1,6 @@
 ---
-title: "Scrambles"
-description: "The Club's position on the scramble—affectionate disdain for the format, genuine respect for its everyman social availability."
+title: Scrambles
+description: The Club's position on the scramble—affectionate disdain for the format, genuine respect for its everyman social availability.
 date: 2026-04-24
 ---
 

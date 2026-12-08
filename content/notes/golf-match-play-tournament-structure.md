@@ -1,6 +1,6 @@
 ---
-title: "Golf Match-Play Tournament Structure"
-description: "How match play scales up into tournaments—brackets, stroke-play qualifying, pool play, and the team points of the Ryder Cup."
+title: Golf Match-Play Tournament Structure
+description: How match play scales up into tournaments—brackets, stroke-play qualifying, pool play, and the team points of the Ryder Cup.
 date: 2026-06-19
 ---
 
@@ -35,7 +35,7 @@ There is also an important distinction between individual match play and paired 
 
 The fundamental structure is therefore:
 
-Hole → match → tournament.
+Hole to match to tournament.
 
 You win holes to win a match. You win matches to advance through a bracket or earn points. The actual stroke totals largely disappear once they have determined who won each hole.
 

@@ -1,6 +1,6 @@
 ---
-title: "Modern Golf Course Architects Compared"
-description: "Contrasts Dye, Fazio, Nicklaus, and Palmer with Coore-Crenshaw and Doak across earthmoving, strategy, and design philosophy."
+title: Modern Golf Course Architects Compared
+description: Contrasts Dye, Fazio, Nicklaus, and Palmer with Coore-Crenshaw and Doak across earthmoving, strategy, and design philosophy.
 date: 2026-07-31
 ---
 
