@@ -1,5 +1,5 @@
 ---
-title: "Understanding Golf Match-Play Scoring"
+title: Understanding Golf Match-Play Scoring
 description: 'How to read a match-play result: why "3 & 2" states a lead in holes rather than a total in strokes.'
 date: 2026-06-12
 ---

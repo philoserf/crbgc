@@ -1,6 +1,6 @@
 ---
-title: "GB&I vs American Golf Culture"
-description: "Contrasts British and American golf club traditions across competition, pace, access, and format to propose a hybrid bogey club model."
+title: GB&I vs American Golf Culture
+description: Contrasts British and American golf club traditions across competition, pace, access, and format to propose a hybrid bogey club model.
 date: 2026-05-08
 ---
 

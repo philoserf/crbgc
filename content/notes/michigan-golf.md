@@ -1,6 +1,6 @@
 ---
-title: "Michigan Golf"
-description: "Why Michigan's glacial landforms make it an underrated golf destination, with Golfweek's top-20 ranking as the evidence."
+title: Michigan Golf
+description: Why Michigan's glacial landforms make it an underrated golf destination, with Golfweek's top-20 ranking as the evidence.
 date: 2026-08-28
 ---
 

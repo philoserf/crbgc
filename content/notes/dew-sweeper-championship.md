@@ -1,6 +1,6 @@
 ---
-title: "Dew Sweeper Championship"
-description: "The Club's sunrise tournament near the summer solstice—a championship that filters for devotion rather than skill."
+title: Dew Sweeper Championship
+description: The Club's sunrise tournament near the summer solstice—a championship that filters for devotion rather than skill.
 date: 2026-04-03
 ---
 

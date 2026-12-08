@@ -1,6 +1,6 @@
 ---
-title: "Commons Day"
-description: "The Club's annual round on common or public ground, in tribute to golf's birthright as a game played on land open to anyone."
+title: Commons Day
+description: The Club's annual round on common or public ground, in tribute to golf's birthright as a game played on land open to anyone.
 date: 2026-03-20
 ---
 

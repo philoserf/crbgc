@@ -1,5 +1,5 @@
 ---
-title: "A Two-Season Hickory Golf Wardrobe"
+title: A Two-Season Hickory Golf Wardrobe
 description: "The 1930s country clothes I wear for hickory golf: two pairs of shooting breeks, a Fair Isle slipover, braces, and stockings, in brown and cream, shared across cold and warm seasons."
 date: 2027-01-15
 ---

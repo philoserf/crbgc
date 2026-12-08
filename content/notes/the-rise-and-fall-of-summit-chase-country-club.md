@@ -1,6 +1,6 @@
 ---
-title: "The Rise and Fall of Summit Chase Country Club"
-description: "Summit Chase Country Club, a 1973 Ward Northrup course in Snellville, Georgia, with granite on its back nine, was sold off nine holes at a time and closed in 2022; by 2025 all of it was zoned for houses."
+title: The Rise and Fall of Summit Chase Country Club
+description: Summit Chase Country Club, a 1973 Ward Northrup course in Snellville, Georgia, with granite on its back nine, was sold off nine holes at a time and closed in 2022; by 2025 all of it was zoned for houses.
 date: 2027-01-08
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "Tom Coyne Golf Writer Profile"
-description: 'Profile of Tom Coyne: MFA novelist, author of the "Course Called" trilogy, and editor of The Golfer''s Journal.'
+title: Tom Coyne Golf Writer Profile
+description: "Profile of Tom Coyne: MFA novelist, author of the \"Course Called\" trilogy, and editor of The Golfer's Journal."
 date: 2025-08-08
 ---
 

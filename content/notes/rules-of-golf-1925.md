@@ -1,6 +1,6 @@
 ---
-title: "Rules of Golf 1925"
-description: "Full text of the Rules of Golf as approved by the R&A in 1920 and amended in 1925, covering definitions, general rules, and medal play."
+title: Rules of Golf 1925
+description: Full text of the Rules of Golf as approved by the R&A in 1920 and amended in 1925, covering definitions, general rules, and medal play.
 date: 2025-09-26
 ---
 

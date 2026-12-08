@@ -1,6 +1,6 @@
 ---
-title: "Hickory Era Golf Writing Survey"
-description: "Survey of literary golf writing from the hickory shaft era, covering key journalists, instructional authors, and essayists across Britain and America."
+title: Hickory Era Golf Writing Survey
+description: Survey of literary golf writing from the hickory shaft era, covering key journalists, instructional authors, and essayists across Britain and America.
 date: 2026-09-11
 ---
 
@@ -50,7 +50,7 @@ The genre begins with Horace G. Hutchinson's "Hints on the Game of Golf" (Edinbu
 
 Sir Walter Simpson's "The Art of Golf" (Edinburgh: David Douglas, 1887) is the first golf book to use photographs to demonstrate the swing (including images of Old Tom Morris), and one of the wittiest ever written; Darwin called it "the most entertaining book ever written on the foibles of the human golfer." Simpson coined the canonical definition: links are too barren for cultivation, but sheep, rabbits, geese, and professionals pick up a precarious living on them.
 
-Willie Park Jr.'s "The Game of Golf" (London: Longmans, 1896) was the first golf book written by a playing professional and a turning point: Park covers stance, grip, swing, the rules, and includes a pioneering chapter, "Laying Out and Keeping Golf-Links," the first written design philosophy by a working architect. Park's later "The Art of Putting" appeared in 1920.
+Willie Park Jr.'s "The Game of Golf" (London: Longmans, 1896) was the first golf book written by a playing professional: Park covers stance, grip, swing, the rules, and includes a pioneering chapter, "Laying Out and Keeping Golf-Links," the first written design philosophy by a working architect. Park's later "The Art of Putting" appeared in 1920.
 
 Harry Vardon (1870–1937) wrote "The Complete Golfer" (Methuen, 1905), going through a second edition the same month, with revised editions in 1914 and after. Vardon's other books include "How to Play Golf" (1912), "Progressive Golf" (1920), and the late-career memoir "My Golfing Life" (1933).
 

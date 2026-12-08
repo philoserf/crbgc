@@ -1,6 +1,6 @@
 ---
-title: "Zen Juice Appreciation Day"
-description: "The Club's annual, tongue-in-cheek celebration of course-side scotch and the calm it lends a shaky stroke."
+title: Zen Juice Appreciation Day
+description: The Club's annual, tongue-in-cheek celebration of course-side scotch and the calm it lends a shaky stroke.
 date: 2026-04-17
 ---
 

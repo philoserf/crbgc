@@ -1,6 +1,6 @@
 ---
-title: "Tad Moore Hickory Golf Clubs"
-description: "Overview of Tad Moore Golf's hickory-shafted club reproductions, their craft, niche market, and role in competitive hickory golf."
+title: Tad Moore Hickory Golf Clubs
+description: Overview of Tad Moore Golf's hickory-shafted club reproductions, their craft, niche market, and role in competitive hickory golf.
 date: 2025-11-07
 ---
 

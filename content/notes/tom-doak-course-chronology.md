@@ -1,6 +1,6 @@
 ---
-title: "Tom Doak Course Chronology"
-description: "Chronological list of all 18-hole original Tom Doak / Renaissance Golf Design courses from 1989 to 2026."
+title: Tom Doak Course Chronology
+description: Chronological list of all 18-hole original Tom Doak / Renaissance Golf Design courses from 1989 to 2026.
 date: 2025-08-29
 ---
 

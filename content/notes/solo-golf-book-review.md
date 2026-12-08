@@ -1,6 +1,6 @@
 ---
-title: "Solo Golf Book Review"
-description: "Gary Belsky's 2026 book argues solo golf rounds are the game's purest form, reviewed for its merits and overreach."
+title: Solo Golf Book Review
+description: Gary Belsky's 2026 book argues solo golf rounds are the game's purest form, reviewed for its merits and overreach.
 date: 2026-10-09
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "Hickory Golf Starter Guide"
-description: "Step-by-step guide to buying first hickory clubs, balls, and joining play organizations with a minimal viable setup."
+title: Hickory Golf Starter Guide
+description: Step-by-step guide to buying first hickory clubs, balls, and joining play organizations with a minimal viable setup.
 date: 2025-11-28
 ---
 

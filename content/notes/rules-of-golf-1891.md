@@ -1,6 +1,6 @@
 ---
-title: "Rules of Golf 1891"
-description: "The 1891 R&A rules covering stroke play, teeing, hazards, ball handling, and match format."
+title: Rules of Golf 1891
+description: The 1891 R&A rules covering stroke play, teeing, hazards, ball handling, and match format.
 date: 2025-10-03
 ---
 

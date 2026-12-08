@@ -1,6 +1,6 @@
 ---
-title: "Sam Snead's Legacy"
-description: "Snead's swing, his majors, his longevity records, and the contested arithmetic behind 82 PGA Tour victories."
+title: Sam Snead's Legacy
+description: Snead's swing, his majors, his longevity records, and the contested arithmetic behind 82 PGA Tour victories.
 date: 2026-09-04
 ---
 
@@ -18,4 +18,4 @@ The famous 82 victories deserve more skepticism. The PGA Tour continues to recog
 
 That complication improves rather than diminishes the proper case for Snead. He need not beat Woods through accounting, nor Nicklaus through majors, nor Hogan through the mythology of technical mastery. Snead belongs slightly below Woods and Nicklaus in an all-time hierarchy because seven majors, with no U.S. Open, leave too much distance from their championship records. Against Hogan the comparison is closer: Hogan's nine majors and concentrated peak are stronger, while Snead's breadth, longevity and sheer volume of winning are greater. Nelson's shorter competitive career makes Snead easier to place above him despite Nelson's extraordinary 1945 season. Recent Masters and PGA material continues to treat Snead naturally among the central figures of his era rather than merely as the owner of an old record, which is the healthier direction for his reputation. ([Masters](https://www.masters.com/en_US/news/articles/2025-04-09/2025-04-09_why_winning_more_than_one_masters_isnt_easy.html))
 
-Snead's real legacy therefore survives even if someone eventually decides that 82 should have been 77 or 74 or some other retrospectively tidy number. Few golfers have provided a more convincing demonstration that power need not look like effort, or that a fundamentally athletic motion can remain viable across decades of changing competition. Watch Hogan and one thinks about mechanics; watch Woods and one thinks about force and control; watch Snead and the temptation is to pick up a club. The distinction matters because golf constantly threatens to become an argument conducted in positions, launch numbers and technical corrections, while Snead's swing remains evidence that the final purpose of technique is to make technique disappear.
+Snead's real legacy therefore survives even if someone eventually decides that 82 should have been 77 or 74 or some other retrospectively tidy number. Few golfers have provided a more convincing demonstration that power need not look like effort, or that an athletic motion can remain viable across decades of changing competition. Watch Hogan and one thinks about mechanics; watch Woods and one thinks about force and control; watch Snead and the temptation is to pick up a club. The distinction matters because golf constantly threatens to become an argument conducted in positions, launch numbers and technical corrections, while Snead's swing remains evidence that the final purpose of technique is to make technique disappear.

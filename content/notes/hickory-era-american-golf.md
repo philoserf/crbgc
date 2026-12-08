@@ -1,6 +1,6 @@
 ---
-title: "Hickory Era American Golf"
-description: "History of American golf from the 1880s to 1935, covering key figures, clubs, tournaments, and equipment of the hickory shaft era."
+title: Hickory Era American Golf
+description: History of American golf from the 1880s to 1935, covering key figures, clubs, tournaments, and equipment of the hickory shaft era.
 date: 2025-12-19
 ---
 

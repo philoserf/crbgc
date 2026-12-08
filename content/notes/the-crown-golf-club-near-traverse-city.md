@@ -1,6 +1,6 @@
 ---
-title: "The Crown Golf Club Near Traverse City"
-description: "The Crown, a public course on the southwest edge of Traverse City, is an everyday northern Michigan course whose hills, ponds, and wetlands do more than its 6,661 yards to make it interesting."
+title: The Crown Golf Club Near Traverse City
+description: The Crown, a public course on the southwest edge of Traverse City, is an everyday northern Michigan course whose hills, ponds, and wetlands do more than its 6,661 yards to make it interesting.
 date: 2027-01-01
 ---
 

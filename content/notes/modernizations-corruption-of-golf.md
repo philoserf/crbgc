@@ -1,6 +1,6 @@
 ---
-title: "Modernization's Corruption of Golf"
-description: "Argues that steel shafts, carts, television, residential development, and the equipment arms race have eroded golf's essential character."
+title: Modernization's Corruption of Golf
+description: Argues that steel shafts, carts, television, residential development, and the equipment arms race have eroded golf's essential character.
 date: 2026-06-26
 ---
 

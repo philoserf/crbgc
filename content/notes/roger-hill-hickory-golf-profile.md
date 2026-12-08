@@ -1,5 +1,5 @@
 ---
-title: "Roger Hill Hickory Golf Profile"
+title: Roger Hill Hickory Golf Profile
 description: "Profile of Roger Hill: Grand Rapids photographer turned hickory golfer, SoHG co-founder, and Michigan Hickory Tour commissioner."
 date: 2025-10-24
 ---

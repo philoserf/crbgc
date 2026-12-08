@@ -1,6 +1,6 @@
 ---
-title: "Kingdom of Shivas Irons Review"
-description: "Compares Michael Murphy's 1997 sequel to Golf in the Kingdom—deeper mysticism, lesser mark on golf literature."
+title: Kingdom of Shivas Irons Review
+description: Compares Michael Murphy's 1997 sequel to Golf in the Kingdom—deeper mysticism, lesser mark on golf literature.
 date: 2026-10-02
 ---
 

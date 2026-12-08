@@ -1,6 +1,6 @@
 ---
-title: "The Endless Golf Equipment Fee"
-description: "Why golf equipment spending never truly ends—real fitting needs braided with manufactured obsolescence and identity."
+title: The Endless Golf Equipment Fee
+description: Why golf equipment spending never truly ends—real fitting needs braided with manufactured obsolescence and identity.
 date: 2026-10-30
 ---
 
@@ -18,6 +18,6 @@ The endless entrance fee arises because legitimate optimization has no natural s
 
 Golf culture adds another layer. Clubs are not merely instruments but objects through which golfers describe themselves. Blades imply one relationship to the game, game-improvement irons another. A minimalist carry bag communicates something different from a fourteen-club tour-style setup. Vintage persimmon, hickory equipment, premium milled putters and aggressively engineered modern drivers all allow players to choose not simply how to play but which version of golf they wish to inhabit. Equipment spending therefore cannot be reduced to buying strokes. Some purchases resemble buying musical instruments: practical value and pleasure of ownership become difficult to separate.
 
-The metaphor overreaches in one direction only: continual spending is not actually required. Golf equipment is often remarkably durable, and technological change is slow enough that a sensibly assembled bag can remain effective for years. The player can stop paying whenever he becomes willing to distinguish inadequacy from novelty. That distinction is harder in golf than manufacturers would like customers to notice because equipment sits immediately beside technique, offering a purchasable answer to problems whose real solutions are often slower and less gratifying.
+The metaphor overreaches in one direction only: continual spending is not actually required. Golf equipment is often durable, and technological change is slow enough that a sensibly assembled bag can remain effective for years. The player can stop paying whenever he becomes willing to distinguish inadequacy from novelty. That distinction is harder in golf than manufacturers would like customers to notice because equipment sits immediately beside technique, offering a purchasable answer to problems whose real solutions are often slower and less gratifying.
 
 The deepest accuracy of the claim therefore lies not in the price of clubs but in the economics of dissatisfaction. Golf begins with an entrance fee, but the equipment industry prospers by repeatedly reopening the gate and convincing players that they have somehow wandered back outside.

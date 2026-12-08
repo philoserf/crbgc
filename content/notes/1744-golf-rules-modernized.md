@@ -1,6 +1,6 @@
 ---
-title: "1744 Golf Rules Modernized"
-description: "The 13 original 1744 rules of golf restated in plain modern English."
+title: 1744 Golf Rules Modernized
+description: The 13 original 1744 rules of golf restated in plain modern English.
 date: 2026-05-22
 ---
 

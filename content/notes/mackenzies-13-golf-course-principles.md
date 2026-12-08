@@ -1,6 +1,6 @@
 ---
-title: "MacKenzie's 13 Golf Course Principles"
-description: "Alister MacKenzie's thirteen principles for an ideal golf course—strategy, variety, natural beauty, and enjoyment for every class of player."
+title: MacKenzie's 13 Golf Course Principles
+description: Alister MacKenzie's thirteen principles for an ideal golf course—strategy, variety, natural beauty, and enjoyment for every class of player.
 date: 2026-07-10
 ---
 

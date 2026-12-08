@@ -1,6 +1,6 @@
 ---
-title: "Hickory Era Golf Club Names"
-description: "Maps historical hickory-era golf club names (mashie, niblick, cleek, etc.) to their modern iron/wood equivalents."
+title: Hickory Era Golf Club Names
+description: Maps historical hickory-era golf club names (mashie, niblick, cleek, etc.) to their modern iron/wood equivalents.
 date: 2025-12-05
 ---
 

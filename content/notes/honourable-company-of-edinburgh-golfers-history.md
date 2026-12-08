@@ -1,6 +1,6 @@
 ---
-title: "Honourable Company of Edinburgh Golfers History"
-description: "Traces the governance evolution of the world's oldest golf club from its 1744 founding at Leith to Muirfield."
+title: Honourable Company of Edinburgh Golfers History
+description: Traces the governance evolution of the world's oldest golf club from its 1744 founding at Leith to Muirfield.
 date: 2026-01-09
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "Golf's Original Constraints"
-description: "Early golf's rules and tools created difficulty and richness, while modern innovations erode the game's vernacular origins."
+title: Golf's Original Constraints
+description: Early golf's rules and tools created difficulty and richness, while modern innovations erode the game's vernacular origins.
 date: 2026-01-23
 ---
 

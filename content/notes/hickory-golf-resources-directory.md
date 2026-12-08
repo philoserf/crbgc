@@ -1,6 +1,6 @@
 ---
-title: "Hickory Golf Resources Directory"
-description: "Curated links to clubs, makers, collectors, and event orgs for hickory golf equipment and play."
+title: Hickory Golf Resources Directory
+description: Curated links to clubs, makers, collectors, and event orgs for hickory golf equipment and play.
 date: 2025-11-21
 ---
 

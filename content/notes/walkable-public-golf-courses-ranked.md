@@ -1,6 +1,6 @@
 ---
-title: "Walkable Public Golf Courses Ranked"
-description: "Force-ranked list of top walkable public golf courses weighted by walking policy, terrain, routing, and course quality."
+title: Walkable Public Golf Courses Ranked
+description: Force-ranked list of top walkable public golf courses weighted by walking policy, terrain, routing, and course quality.
 date: 2026-03-13
 ---
 

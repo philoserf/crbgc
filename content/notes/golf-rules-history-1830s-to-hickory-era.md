@@ -1,6 +1,6 @@
 ---
-title: "Golf Rules History 1830s to Hickory Era"
-description: "Traces continuity in golf rules from Scotland's 1829 St Andrews code through the U.S. hickory era of the 1910s–1930s."
+title: Golf Rules History 1830s to Hickory Era
+description: Traces continuity in golf rules from Scotland's 1829 St Andrews code through the U.S. hickory era of the 1910s–1930s.
 date: 2026-05-29
 ---
 
