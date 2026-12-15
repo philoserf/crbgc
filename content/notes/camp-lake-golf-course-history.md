@@ -36,31 +36,33 @@ Documentation thins after 1939. The course was still a community fixture in the 
 
 By the spring of 1948 the course had new owners and half its holes. An advertisement in the Sentinel-Leader that April, headed "Come One—Come All," invited "everybody interested in Golf" to a pot luck dinner at the Camp Lake Golf Club. "This sporty 9-hole course under new ownership," it said, "is planning a very interesting and active season for all Golfers and families," with special events every week, parties every two or three, meals at the clubhouse, and special membership rates.[^14] The owners, who promised to serve the coffee, are not named. This is the earliest record found of the course at nine holes.
 
-Broman died on a Sunday in March 1958, aged 76, at a local convalescent home. Funeral services were held at the Hessel Funeral Home, with burial in Greenwood Cemetery under Masonic auspices; he belonged to Sparta Lodge No. 334, F&AM, and to Fountain Street Baptist Church in Grand Rapids, and was survived by his wife Helen and two sisters. The Sentinel-Leader's account is spare about the course itself, noting only that he had "operated the Camp Lake golf course previous to his retirement seven years ago."[^15] That puts his retirement around 1951, three years after the advertisement announcing new ownership, and nothing found so far reconciles the two. The Camp Lake column in the same issue was warmer, and confirms the partnership: "Charlie and his wife were former owners of the Golf Club."
+The likeliest name is Harold Lester. The previous September, Golfdom's news column had reported "Camp Lake GC, Sparta, Wis., sold to Harold Lester, Chicago."[^15] The state is a slip: Sparta, Wisconsin's course lay on Perch Lake, and the city was offered it that year and bought it.[^16] Two summers later the Sentinel-Leader named "Mr. Lester, the golf club operator," when more than a thousand employees of a Grand Rapids plant held their picnic on the club grounds—no golf that day, since it took the entire course to park their cars.[^17]
 
-## Harold Lister, and a course cut in half
+Broman died on a Sunday in March 1958, aged 76, at a local convalescent home. Funeral services were held at the Hessel Funeral Home, with burial in Greenwood Cemetery under Masonic auspices; he belonged to Sparta Lodge No. 334, F&AM, and to Fountain Street Baptist Church in Grand Rapids, and was survived by his wife Helen and two sisters. The Sentinel-Leader's account is spare about the course itself, noting only that he had "operated the Camp Lake golf course previous to his retirement seven years ago."[^18] That puts his retirement around 1951, four years after Golfdom reported the sale, and nothing found so far reconciles the two. The Camp Lake column in the same issue was warmer, and confirms the partnership: "Charlie and his wife were former owners of the Golf Club."
 
-By 1963 the course belonged to Harold Lister. No item recording his purchase has been found; the only evidence of it is retrospective, in the notice of the next sale. Whether he was among the new owners of 1948 is not established.
+## Harold Lester, and a course cut in half
 
-The loss of the second nine is better dated than explained. Eighteen holes were open to the public in May 1939 and nine were advertised in April 1948, so the cut came between those two dates, fifteen years or more before the 1963 notice. The advertisement does not say whether the new owners made the cut or bought the course that way, or where the lost holes ran.
+Harold Lester appears to have held the course for some sixteen years: reported as its buyer in 1947, named as its operator in 1950, and the seller in 1963, when the sale notice spelled him "Lister." The two earlier sources agree on Lester. No deed has been found, so the chain from Broman to Lester rests on the trade-press item and the newspaper, not on a recorded conveyance.
+
+The loss of the second nine is better dated than explained. Eighteen holes were open to the public in May 1939 and nine were advertised in April 1948, so the cut came between those two dates. Nothing says whether Lester made the cut after he bought the course or bought it already halved, or where the lost holes ran.
 
 ## DeFouw and Way, 1963
 
-On June 5, 1963, the Sentinel-Leader announced "Camp Lake Golf Course Now Open," calling it "Sparta's newest business enterprise"—a description that plainly meant the renovated and reopened operation, not a new course. The owners were Gordon DeFouw and Eddie Way, his son-in-law, who had moved from Grand Rapids to the clubhouse and grounds they had recently bought from Harold Lister and had set about rejuvenating. The paper gave the shape of the property plainly: "The course consists of nine holes lying west of Camp Lake and east of Division St."[^16] That is the nine that survives, on the same ground rather than on a separate course built nearby.
+On June 5, 1963, the Sentinel-Leader announced "Camp Lake Golf Course Now Open," calling it "Sparta's newest business enterprise"—a description that plainly meant the renovated and reopened operation, not a new course. The owners were Gordon DeFouw and Eddie Way, his son-in-law, who had moved from Grand Rapids to the clubhouse and grounds they had recently bought from Harold Lester—"Lister" in the notice—and had set about rejuvenating. The paper gave the shape of the property plainly: "The course consists of nine holes lying west of Camp Lake and east of Division St."[^19] That is the nine that survives, on the same ground rather than on a separate course built nearby.
 
 ## Moose Lodge No. 50, 1974–1977
 
-The Grand Rapids–Sparta Moose Lodge No. 50, which began in downtown Grand Rapids and has moved twice,[^17] bought the property in 1974—the golf course together with its chalet clubhouse at 11510 N. Division Avenue. The lodge did not build a golf course; it acquired one already more than four decades old.
+The Grand Rapids–Sparta Moose Lodge No. 50, which began in downtown Grand Rapids and has moved twice,[^20] bought the property in 1974—the golf course together with its chalet clubhouse at 11510 N. Division Avenue. The lodge did not build a golf course; it acquired one already more than four decades old.
 
-The lodge's own retrospective, published in the North Kent Leader in January 1978, tells what followed. Members were meeting in the basement when, in June 1975, "a fire demolished the building." They rebuilt the basement themselves, hired a company to put up the shell of the upper story, and finished the interior with their own labor, moving upstairs in September 1977. The large dancing area was still unfinished when the article appeared, and secretary-treasurer Jim Bouman reported that membership and assets had grown substantially in the lodge's three years there. The occasion for the piece was a tribute dinner set for January 28, at which the Fellowship Degree went to Bill Pyard, Fred Lesert, and Dick Campbell.[^18]
+The lodge's own retrospective, published in the North Kent Leader in January 1978, tells what followed. Members were meeting in the basement when, in June 1975, "a fire demolished the building." They rebuilt the basement themselves, hired a company to put up the shell of the upper story, and finished the interior with their own labor, moving upstairs in September 1977. The large dancing area was still unfinished when the article appeared, and secretary-treasurer Jim Bouman reported that membership and assets had grown substantially in the lodge's three years there. The occasion for the piece was a tribute dinner set for January 28, at which the Fellowship Degree went to Bill Pyard, Fred Lesert, and Dick Campbell.[^21]
 
 The chalet Charley Broman's successors had rejuvenated in 1963 was therefore gone within two years of the Moose taking it over, and the building that stands on the site is the members' own work. The course they bought with it is the same nine holes the Sentinel-Leader described in 1963—west of Camp Lake, east of Division—which are in turn nine of the eighteen Broman had open in 1939.
 
 ## The course today
 
-Under Moose ownership the course settled into its present form: a small nine-hole course belonging to Lodge No. 50 and open primarily to members and their guests.[^19] The back course is generally listed at 2,764 yards and par 35, with three par threes, four par fours, and two par fives; the forward course runs about 2,385 yards, given par 37 in some databases.[^20]
+Under Moose ownership the course settled into its present form: a small nine-hole course belonging to Lodge No. 50 and open primarily to members and their guests.[^22] The back course is generally listed at 2,764 yards and par 35, with three par threes, four par fours, and two par fives; the forward course runs about 2,385 yards, given par 37 in some databases.[^23]
 
-Back-tee yardages as published by the golf databases—useful, but not verified against the course:[^20]
+Back-tee yardages as published by the golf databases—useful, but not verified against the course:[^23]
 
 |      Hole |     Yards |    Par |
 | --------: | --------: | -----: |
@@ -75,17 +77,17 @@ Back-tee yardages as published by the golf databases—useful, but not verified 
 |         9 |       417 |      5 |
 | **Total** | **2,764** | **35** |
 
-The terrain is rolling and tree-lined, with several ponds in play. One modern description carries what sounds like inherited history—that the property was built from pastureland and once owned by a golf professional[^19]—which fits Broman loosely but is not documented well enough to say whom or when it means.
+The terrain is rolling and tree-lined, with several ponds in play. One modern description carries what sounds like inherited history—that the property was built from pastureland and once owned by a golf professional[^22]—which fits Broman loosely but is not documented well enough to say whom or when it means.
 
-No current USGA Course Rating or Slope Rating is published for either set of tees; the databases that normally carry them show blanks or zero placeholders.[^21] Nothing found so far shows that this course or its Camp Lake predecessor was ever officially rated, though an expired rating could simply have dropped out of the modern databases. Golf Association of Michigan records would settle it.
+No current USGA Course Rating or Slope Rating is published for either set of tees; the databases that normally carry them show blanks or zero placeholders.[^24] Nothing found so far shows that this course or its Camp Lake predecessor was ever officially rated, though an expired rating could simply have dropped out of the modern databases. Golf Association of Michigan records would settle it.
 
-The lodge and the course remain tied to the Camp Lake community: local planning documents list the Moose facility as a private nine-hole golf course and lodge,[^22] and the Camp Lake Association has used the property for golf events and community gatherings.[^23]
+The lodge and the course remain tied to the Camp Lake community: local planning documents list the Moose facility as a private nine-hole golf course and lodge,[^25] and the Camp Lake Association has used the property for golf events and community gatherings.[^26]
 
 ## The dates the directories give
 
-Several golf directories give 1950 as the opening year.[^24] That is incompatible with the newspaper record and should not be used: an established Broman operation existed by 1930, organized club play ran through the 1930s, eighteen holes were open in 1939, and golf continued in 1945. If the date means anything at all, it is probably an approximation of Broman's retirement or a later administrative milestone.
+Several golf directories give 1950 as the opening year.[^27] That is incompatible with the newspaper record and should not be used: an established Broman operation existed by 1930, organized club play ran through the 1930s, eighteen holes were open in 1939, and golf continued in 1945. If the date means anything at all, it is probably an approximation of Broman's retirement or a later administrative milestone.
 
-One database gives 1922 instead.[^21] That is chronologically plausible—it would sit comfortably before the mature operation of 1930—but no contemporary source has been found to support it.
+One database gives 1922 instead.[^24] That is chronologically plausible—it would sit comfortably before the mature operation of 1930—but no contemporary source has been found to support it.
 
 ## Chronology
 
@@ -100,10 +102,11 @@ One database gives 1922 instead.[^21] That is chronologically plausible—it wou
 | **1938**           | Broman family running golf and food service; tournaments documented.                             |
 | **1939**           | Course explicitly **eighteen holes** and open to the public; fall tournament to a 36-hole final. |
 | **1945**           | Still active, hosting Chamber of Commerce golf.                                                  |
-| **1948**           | Advertised in April as a **nine-hole course** under new, unnamed ownership.                      |
+| **1947**           | Golfdom reports in September the sale to Harold Lester of Chicago.                               |
+| **1948**           | Advertised in April as a **nine-hole course** under new ownership, likely Lester's.              |
+| **1950**           | Lester named as the club's operator.                                                             |
 | **c. 1951**        | Broman's retirement, by the reckoning of his 1958 obituary.                                      |
-| Before 1963        | Harold Lister owns it; acquisition date unresolved.                                              |
-| **1963**           | Gordon DeFouw and Eddie Way buy from Lister, rejuvenate, and reopen as a **nine-hole course**.   |
+| **1963**           | Gordon DeFouw and Eddie Way buy from Lester, rejuvenate, and reopen as a **nine-hole course**.   |
 | **1974**           | Moose Lodge No. 50 buys the course and chalet clubhouse.                                         |
 | **June 1975**      | Fire destroys the chalet.                                                                        |
 | **1975–77**        | Members rebuild, much of the work their own.                                                     |
@@ -113,7 +116,7 @@ One database gives 1922 instead.[^21] That is chronologically plausible—it wou
 
 ## What remains unresolved
 
-Four questions the record does not answer. First, and largest, the fate of the second nine: it was gone by April 1948, but no item records its abandonment, and nothing says where those holes ran. Aerial photography, plats, and tax maps would be the way at it; recovering them would also recover the original architecture of the Camp Lake course and might push the lineage back past 1930. Second, the ownership between Broman and DeFouw: who the new owners of 1948 were, how their arrival squares with a Broman retirement around 1951, and when Harold Lister, attested only by the 1963 sale notice, bought the course. Third, the day of the June 1975 fire; the 1978 retrospective gives only the month, and contemporary coverage falls outside the digitized range of both the Sentinel-Leader, which ends in 1971, and the North Kent Leader, which begins in 1977. Fourth, whether the course was ever officially rated.
+Four questions the record does not answer. First, and largest, the fate of the second nine: it was gone by April 1948, but no item records its abandonment, nothing says whether Broman or Lester dropped them, and nothing says where they ran. Aerial photography, plats, and tax maps would be the way at it; recovering them would also recover the original architecture of the Camp Lake course and might push the lineage back past 1930. Second, the ownership between Broman and DeFouw: no deed confirms the 1947 sale to Harold Lester, and nothing squares it with a Broman retirement around 1951. Third, the day of the June 1975 fire; the 1978 retrospective gives only the month, and contemporary coverage falls outside the digitized range of both the Sentinel-Leader, which ends in 1971, and the North Kent Leader, which begins in 1977. Fourth, whether the course was ever officially rated.
 
 ## A note on the sources
 
@@ -147,22 +150,28 @@ Newspaper citations below are to the Sparta Township Historical Commission's dig
 
 [^14]: _The Sentinel-Leader_ (Sparta, Mich.), April 15, 1948, p. [folio not visible in the scan; inside page]. Archive: The Sentinel Leader - 04_1948 - Page 10 .pdf, first page of the file, second column, <https://spartahistory.org/newspaper_splits/The%20Sentinel%20Leader/1948/The%20Sentinel%20Leader%20-%2004_1948%20-%20Page%2010%20.pdf>. Snippet: "This sporty 9-hole course under new ownership is planning a very interesting and active season".
 
-[^15]: _The Sentinel-Leader_ (Sparta, Mich.), March 26, 1958, p. [folio illegible; inside page]. Archive: The Sentinel Leader - 03_1958 - Page 10 .pdf, <https://spartahistory.org/newspaper_splits/The%20Sentinel%20Leader/1958/The%20Sentinel%20Leader%20-%2003_1958%20-%20Page%2010%20.pdf>. Snippet: "operated the Camp Lake golf course previous to his retirement seven years ago." The Camp Lake column in the same issue (03_1958 - Page 11) adds: "Charlie and his wife were former owners of the Golf Club." A Masonic resolution printed April 2, 1958 (04_1958 - Page 1) gives the death as Sunday, March 23, 1958.
+[^15]: Herb Graffis, "News of the Golf World in Brief," _Golfdom_, September 1947, p. 7, digitized by the Michigan State University Libraries Turfgrass Information Center. Archive: 1947sep3.pdf, fifth page of the file, <https://archive.lib.msu.edu/tic/golfd/article/1947sep3.pdf>. Snippet: "Camp Lake GC, Sparta, Wis., sold to Harold Lester, Chicago."
 
-[^16]: _The Sentinel-Leader_ (Sparta, Mich.), June 5, 1963, p. 1. Archive: The Sentinel Leader - 06_1963 - Page 1 .pdf, <https://spartahistory.org/newspaper_splits/The%20Sentinel%20Leader/1963/The%20Sentinel%20Leader%20-%2006_1963%20-%20Page%201%20.pdf>. Snippet: "The course consists of nine holes lying west of Camp Lake".
+[^16]: Sparta, Wisconsin's course history, River Run Golf Course, <https://www.riverrunsparta.com/course-history/>. Snippet: "In 1947, the City of Sparta was approached with an offer to purchase a Golf Course that was located along the south side of Perch Lake."
 
-[^17]: Yelp listing, "Moose Grand Rapids-Sparta Lodge Number 50," <https://www.yelp.com/biz/moose-grand-rapids-sparta-lodge-number-50-sparta> (lodge established 1908, began in downtown Grand Rapids, has moved twice). Unverified against lodge records.
+[^17]: _The Sentinel-Leader_ (Sparta, Mich.), August 17, 1950, p. 1. Archive: The Sentinel Leader - 08_1950 - Page 9 .pdf, <https://spartahistory.org/newspaper_splits/The%20Sentinel%20Leader/1950/The%20Sentinel%20Leader%20-%2008_1950%20-%20Page%209%20.pdf>. Snippet: "Mr. Lester, the golf club operator, did an excellent job caring for the needs of so many people". Headline: "Golf Club Is Popular Spot For Picnics"; vol. 73, no. 33.
 
-[^18]: _North Kent Leader_ (Sparta, Mich.), January 25, 1978, p. 1. Archive: North Kent Leader - 01-25-1978 - Page 1.pdf, <https://spartahistory.org/newspaper_splits/North%20Kent%20Leader/1978/01_1978/North%20Kent%20Leader%20-%2001-25-1978%20-%20Page%201.pdf>. Snippet: "a fire demolished the building in June of 1975". Headline: "Sparta Moose Honors Members"; vol. 102, no. 4.
+[^18]: _The Sentinel-Leader_ (Sparta, Mich.), March 26, 1958, p. [folio illegible; inside page]. Archive: The Sentinel Leader - 03_1958 - Page 10 .pdf, <https://spartahistory.org/newspaper_splits/The%20Sentinel%20Leader/1958/The%20Sentinel%20Leader%20-%2003_1958%20-%20Page%2010%20.pdf>. Snippet: "operated the Camp Lake golf course previous to his retirement seven years ago." The Camp Lake column in the same issue (03_1958 - Page 11) adds: "Charlie and his wife were former owners of the Golf Club." A Masonic resolution printed April 2, 1958 (04_1958 - Page 1) gives the death as Sunday, March 23, 1958.
 
-[^19]: ForeTee, "Sparta Moose Lodge," <https://foretee.com/courses/michigan/sparta/usa/sparta-moose-lodge/11792> (private nine-hole course for Moose members and guests; "formerly owned by a golf professional and was built on a pasture"; three ponds in play on four holes).
+[^19]: _The Sentinel-Leader_ (Sparta, Mich.), June 5, 1963, p. 1. Archive: The Sentinel Leader - 06_1963 - Page 1 .pdf, <https://spartahistory.org/newspaper_splits/The%20Sentinel%20Leader/1963/The%20Sentinel%20Leader%20-%2006_1963%20-%20Page%201%20.pdf>. Snippet: "The course consists of nine holes lying west of Camp Lake".
 
-[^20]: Hole-by-hole yardages and forward-tee figures: golf database scorecard. [Source TBD; the GolfLink scorecard page is a candidate but was not verified against this table.]
+[^20]: Yelp listing, "Moose Grand Rapids-Sparta Lodge Number 50," <https://www.yelp.com/biz/moose-grand-rapids-sparta-lodge-number-50-sparta> (lodge established 1908, began in downtown Grand Rapids, has moved twice). Unverified against lodge records.
 
-[^21]: GolfLink, "Grand Rapids/Sparta Moose Lodge #50 Golf Course," <https://www.golflink.com/golf-courses/mi/sparta/grand-rapids-sparta-moose-golf-course> (9 holes, 2,764 yards, par 35, rating 0.0, slope 0, "opened in 1922").
+[^21]: _North Kent Leader_ (Sparta, Mich.), January 25, 1978, p. 1. Archive: North Kent Leader - 01-25-1978 - Page 1.pdf, <https://spartahistory.org/newspaper_splits/North%20Kent%20Leader/1978/01_1978/North%20Kent%20Leader%20-%2001-25-1978%20-%20Page%201.pdf>. Snippet: "a fire demolished the building in June of 1975". Headline: "Sparta Moose Honors Members"; vol. 102, no. 4.
 
-[^22]: Algoma Township planning document. [Title, date, and page TBD.]
+[^22]: ForeTee, "Sparta Moose Lodge," <https://foretee.com/courses/michigan/sparta/usa/sparta-moose-lodge/11792> (private nine-hole course for Moose members and guests; "formerly owned by a golf professional and was built on a pasture"; three ponds in play on four holes).
 
-[^23]: Camp Lake Association. [Source TBD.]
+[^23]: Hole-by-hole yardages and forward-tee figures: golf database scorecard. [Source TBD; the GolfLink scorecard page is a candidate but was not verified against this table.]
 
-[^24]: GolfMichigan.com, "Sparta Moose Lodge," <https://www.golfmichigan.com/golfcourses/sparta-moose-lodge> ("opened in 1950"); The Social Golfer, "Sparta Moose Lodge," <https://www.thesocialgolfer.com/golf-courses/united-states/michigan/sparta-moose-lodge> ("built in 1950").
+[^24]: GolfLink, "Grand Rapids/Sparta Moose Lodge #50 Golf Course," <https://www.golflink.com/golf-courses/mi/sparta/grand-rapids-sparta-moose-golf-course> (9 holes, 2,764 yards, par 35, rating 0.0, slope 0, "opened in 1922").
+
+[^25]: Algoma Township planning document. [Title, date, and page TBD.]
+
+[^26]: Camp Lake Association. [Source TBD.]
+
+[^27]: GolfMichigan.com, "Sparta Moose Lodge," <https://www.golfmichigan.com/golfcourses/sparta-moose-lodge> ("opened in 1950"); The Social Golfer, "Sparta Moose Lodge," <https://www.thesocialgolfer.com/golf-courses/united-states/michigan/sparta-moose-lodge> ("built in 1950").
