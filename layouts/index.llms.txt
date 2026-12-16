@@ -22,6 +22,8 @@ Base URL: {{ .Site.BaseURL }}
   machine reader scanning for a topic is served by alphabetical order. The list
   page orders ByDate.Reverse; the two deliberately disagree. */ -}}
 {{- with (.Site.GetPage "/notes") }}{{ template "llms-section" (dict "heading" "Notes" "pages" .Pages.ByTitle) }}{{ end }}
+{{- $about := slice }}{{ range slice "/about" "/colophon" }}{{ with site.GetPage . }}{{ $about = $about | append . }}{{ end }}{{ end }}
+{{- template "llms-section" (dict "heading" "About" "pages" $about) }}
 ## Feeds
 
 - [RSS]({{ "index.xml" | absURL }})
