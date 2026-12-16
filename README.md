@@ -11,6 +11,8 @@ This repo holds Hugo source for the site. It is **not** the authoritative copy o
 ```
 content/
   _index.md                       # homepage intro
+  about.md                        # what the Club is, who keeps it, how to reach it
+  colophon.md                     # design, typefaces, tools, license
   governance/                     # bylaws, standing rules, special rules, officers
   notices/                        # RONR-required notices (meetings, motions, amendments)
   minutes/                        # meeting minutes archive
@@ -33,7 +35,7 @@ The homepage is curated, not a mirror of the nav. The nav carries five sections;
 - **Everything in `layouts/` is hand-formatted.** These are Hugo templates, which `bun fmt` cannot parse — its HTML formatter would flatten `{{ if }}`/`{{ range }}` structure and reflow template comments as prose — and `index.llms.txt` and `home.rss.xml` are templates whose whitespace is the output. The exclusion lives in `bunfig.toml`; `bun fmt` also skips whatever `.gitignore` ignores.
 - **The title is the filename is the URL** — in the four dated sections. Hugo normalizes the title (lowercased, punctuation dropped, spaces to hyphens) into the URL segment; the filename is that same string, with no date prefix. No content file carries a `slug:`. `layouts/partials/validate-content.html` fails the build when a filename and its URL segment disagree, and when two posts in a section would claim the same URL.
 - **`governance` is deliberately exempt.** It is absent from `[permalinks]`, so a governance URL comes from its filename and a retitle cannot move it — which is what keeps the site's most heavily cited documents citable. The build checks those the other way round: the normalized title must match the filename, so a retitle that skips the rename still fails rather than orphaning the page from its own name.
-- **A new section is validated without being named.** `validate-content.html` checks every page and treats every section except `governance` as dated, so a new section must carry dates — or, if it is atemporal, be added to the governance exemption. Every page's normalized title must also match its filename, so a section left out of `[permalinks]` — whose URLs then come from filenames, as governance's do — still cannot drift from its titles.
+- **A new section is validated without being named.** `validate-content.html` checks every page and treats every section except `governance` as dated (the pages at the content root, About and Colophon, are exempt too), so a new section must carry dates — or, if it is atemporal, be added to the governance exemption. Every page's normalized title must also match its filename, so a section left out of `[permalinks]` — whose URLs then come from filenames, as governance's do — still cannot drift from its titles.
 - **Retitling a published post changes its URL.** Rename the file to match and list the old path under `aliases:`, which Hugo publishes as a redirect. Note that Hugo drops `&` entirely — "Dream Golf & Cabot" would give `dream-golf-cabot`, so write "and" in the title when you want it in the URL.
 - **Internal links and their heading fragments are checked.** The build fails when a
   root-relative `](/path)` link names no page — the usual cause is a retitled post linked by
