@@ -86,9 +86,10 @@
     item-row.html renders its list row as "January 1, 0001". CLAUDE.md
     described the feed half of this in prose; prose is where the rules that
     broke silently used to live (#56, #61, #112). governance is excluded:
-    those documents are atemporal.
+    those documents are atemporal. So are the pages at the root, About and
+    Colophon, which belong to no section.
   */}}
-  {{- if and (ne $section "governance") .Date.IsZero -}}
+  {{- if and (ne $section "governance") (ne $section "") .Date.IsZero -}}
     {{- errorf "%s: no date — a post in a dated section must carry one. Without it the page publishes but never reaches /index.xml, and its list row renders January 1, 0001." $file -}}
   {{- end -}}
   {{/* #56: nothing in frontmatter pins a URL any more — it is the title as
