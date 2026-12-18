@@ -18,6 +18,4 @@ The Club keeps its own ledger. The [Club Bogey Handicap](/governance/standing-ru
 
 Sources:
 
-- Luis Rivero, [Explaining the Anti-Handicap in TheGrint App](https://thegrint.com/range/post/explaining-the-anti-handicap-in-thegrint-app), TheGrint, July 20, 2021. The definition: the eight highest differentials among the last 20 rounds, shown under the Handicap Index.
 - Alan Bastable, [Do you know your 'anti-handicap'? Here's why that rarely-cited stat is so useful](https://golf.com/instruction/your-anti-handicap-number-valuable/), GOLF.com, July 30, 2021. The gap between index and anti-handicap as a measure of consistency, and Bob Carney's 1988 "shakiness quotient."
-- United States Golf Association, [Rules of Handicapping, Rule 5.1: Calculation of a Score Differential](https://www.usga.org/handicapping/roh/Content/rules/5%201%20Calculation%20of%20a%20Score%20Differential.htm). The score differential formula.
