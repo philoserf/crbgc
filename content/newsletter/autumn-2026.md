@@ -26,7 +26,7 @@ The newly established Club took its season to Washington State and kept three of
 
 ## Where to play near Rockford
 
-Public courses within 50 miles of Rockford, Michigan, were scored against Alister MacKenzie's 13 principles, one point for each. The top five:
+Public courses within 50 miles of Rockford, Michigan, were scored against Alister MacKenzie's 13 principles, with up to one point for each. The top five:
 
 1. Diamond Springs, 12.5
 2. Pilgrim's Run, 12
@@ -45,5 +45,5 @@ The Zen Juice Protocol, from the [Standing Rules](/governance/standing-rules/#ru
 ## Ahead: October to December
 
 - **October 31:** Michigan's handicap season closes
-- **Season's end:** margins against the Colonel are due for [the Colonel's Cup](/notes/the-colonels-cup/)
+- **Season's end:** [the Colonel's Cup](/notes/the-colonels-cup/) goes to the Member with the best aggregate margin against Colonel Bogey
 - **June 21, 2027:** the [Annual Meeting](/notices/notice-of-2027-annual-meeting/), at Forest Dunes Golf Club, Roscommon, Michigan
