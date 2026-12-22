@@ -1,9 +1,9 @@
 ---
-title: "The Ground Score, Spring 2026"
+title: "Spring 2026"
 description: "Handicap season opens in Michigan, the Club has nothing written down, and the newsletter explains its name."
 date: 2026-04-01
 issue: 1
-image: spring-2026.svg
+image: spring.svg
 image_alt: "A golf hole at sunrise, with a red flag on the green"
 compiled: "Compiled in December 2026 from the Club's record."
 ---

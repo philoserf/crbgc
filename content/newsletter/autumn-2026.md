@@ -1,9 +1,9 @@
 ---
-title: "The Ground Score, Autumn 2026"
+title: "Autumn 2026"
 description: "Three Club traditions in eight days in Washington State, a draft code of rules, and the last month of the Michigan season."
 date: 2026-10-01
 issue: 3
-image: autumn-2026.svg
+image: autumn.svg
 image_alt: "A golf hole with its trees turned, and a snow-capped mountain behind it"
 compiled: "Compiled in December 2026 from the Club's record."
 ---

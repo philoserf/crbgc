@@ -1,9 +1,9 @@
 ---
-title: "The Ground Score, Winter 2027"
+title: "Winter 2027"
 description: "Johnny Fischer's last win for hickory, the anti-handicap, a new price for the lost ball, and golf for the closed season."
 date: 2027-01-01
 issue: 4
-image: winter-2027.svg
+image: winter.svg
 image_alt: "A golf hole under snow, with bare trees and a red flag"
 ---
 

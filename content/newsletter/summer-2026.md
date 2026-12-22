@@ -1,9 +1,9 @@
 ---
-title: "The Ground Score, Summer 2026"
+title: "Summer 2026"
 description: "The Club adopts its Bylaws on the solstice, scrambles are put in their place, and three traditions wait for dates."
 date: 2026-07-01
 issue: 2
-image: summer-2026.svg
+image: summer.svg
 image_alt: "A golf hole in full summer, with green trees and a red flag"
 compiled: "Compiled in December 2026 from the Club's record."
 ---
