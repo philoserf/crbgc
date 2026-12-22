@@ -17,7 +17,7 @@ The governing documents, notices, minutes, and news are written in this site's s
 
 ## Tools
 
-The pages are built with [Hugo](https://gohugo.io/), with [Task](https://taskfile.dev/) running the build and checks, [Bun](https://bun.com/)’s formatter tidying the source, and [Biome](https://biomejs.dev/) checking the stylesheet. A [Cloudflare Worker](https://workers.cloudflare.com/) serves the built site and rebuilds it each Friday morning, so a post dated ahead appears by the first Friday on or after its date. The source is on [GitHub](https://github.com/philoserf/crbgc).
+The pages are built with [Hugo](https://gohugo.io/), with [Task](https://taskfile.dev/) running the build and checks, [Bun](https://bun.com/)’s formatter tidying the source, and [Biome](https://biomejs.dev/) checking the stylesheet. A [Cloudflare Worker](https://workers.cloudflare.com/) serves the built site and rebuilds it each morning, so a post dated ahead appears on its date. The source is on [GitHub](https://github.com/philoserf/crbgc).
 
 ## License
 
