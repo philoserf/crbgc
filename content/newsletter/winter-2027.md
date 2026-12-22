@@ -19,7 +19,7 @@ The Society of Hickory Golfers names him the last player to win the Amateur with
 
 ## Club business
 
-**The lost ball gets a price.** Under the Standing Rules, a Member who loses a ball drops another without penalty. The draft [Rules of Golf](/governance/rules-of-golf/) would charge one stroke. A revision on November 5 moved the drop to the edge of the fairway and ruled that the hole can then be halved but not won. The lost ball is one of four questions reserved for the June vote, with the honor, the stymie, and the cart path.
+**The lost ball gets a price.** Under the Standing Rules, a Member who loses a ball drops another without penalty. The draft [Rules of Golf](/governance/rules-of-golf/) would charge one stroke. A revision on November 5 would put the drop at the edge of the fairway and let the hole be halved but not won. The lost ball is one of four questions reserved for the June vote, with the honor, the stymie, and the cart path.
 
 **On the site.** A new note now goes up every Friday, December added an [About page](/about/) and a [colophon](/colophon/), and this newsletter began.
 
