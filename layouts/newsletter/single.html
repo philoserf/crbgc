@@ -1,0 +1,53 @@
+{{ define "main" }}
+  {{/* An issue is dated the first day of a quarter and reports the quarter before
+    it. The reported quarter comes from that date: nothing else in frontmatter
+    names it. "From the notes" lists the notes dated in the reported quarter, so
+    no issue keeps a list by hand.
+  */}}
+  {{ $month := int .Date.Month }}
+  {{ if or (ne .Date.Day 1) (ne (mod $month 3) 1) }}
+    {{ errorf "%s: date %s is not the first of January, April, July, or October — an issue reports the quarter that ended the day before it." .File.Path (.Date.Format "2006-01-02") }}
+  {{ end }}
+  {{ $next := time.AsTime (printf "%d-%02d-01" .Date.Year $month) }}
+  {{ $start := $next.AddDate 0 -3 0 }}
+  {{ $quarter := printf "%s to %s" ($start.Format "January") (($next.AddDate 0 0 -1).Format "January") }}
+  <article>
+    {{ with .Params.image }}
+      {{ $path := printf "newsletter/%s" . }}
+      {{ with resources.Get $path }}
+        <img
+          class="issue-image"
+          src="{{ .RelPermalink }}"
+          alt="{{ $.Params.image_alt }}"
+          width="1200"
+          height="420"
+        />
+      {{ else }}
+        {{ errorf "%s: image %q is not in assets/newsletter/" $.File.Path . }}
+      {{ end }}
+    {{ end }}
+    <h1>{{ partial "page-title.html" . }}</h1>
+    <p class="post-date">
+      {{ with .Params.issue }}No. {{ . }} &middot;{{ end }}
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+      &middot; Reporting {{ $quarter }}
+      {{ with .Params.compiled }}<br />{{ . }}{{ end }}
+    </p>
+    {{ .Content }}
+    {{ $notes := where (where site.RegularPages "Section" "notes") "Date" "ge" $start }}
+    {{ with (where $notes "Date" "lt" $next).ByDate }}
+      <h2>From the notes</h2>
+      <p>The Club&rsquo;s essays dated {{ $quarter }}:</p>
+      <ul class="item-list">
+        {{ range . }}
+          <li>
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            <time class="item-date" datetime="{{ .Date.Format "2006-01-02" }}">
+              {{ .Date.Format "January 2" }}
+            </time>
+          </li>
+        {{ end }}
+      </ul>
+    {{ end }}
+  </article>
+{{ end }}

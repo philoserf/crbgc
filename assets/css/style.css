@@ -292,6 +292,13 @@ ul.doc-list > li:last-child {
   margin: -0.5rem 0 1.5rem;
 }
 
+.issue-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 1.5rem;
+}
+
 .doc-desc {
   color: var(--muted);
 }

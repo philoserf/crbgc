@@ -11,7 +11,7 @@ The Charter Members, **Mark Ayers** and **Dean Chase**, formed the Club informal
 
 ## What this site holds
 
-This site is the Club's formal record: the [governing documents](/governance/), [notices](/notices/) of meetings, the [minutes](/minutes/) that record what the meetings decided, and [news](/news/) of the Club. The [notes](/notes/) are the informal side, essays and history and course writing where the Club thinks out loud.
+This site is the Club's formal record: the [governing documents](/governance/), [notices](/notices/) of meetings, the [minutes](/minutes/) that record what the meetings decided, and [news](/news/) of the Club. [The Ground Score](/newsletter/), the newsletter, gathers each quarter into one issue. The [notes](/notes/) are the informal side, essays and history and course writing where the Club thinks out loud.
 
 ## Reaching the Club
 

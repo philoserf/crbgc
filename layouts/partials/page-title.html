@@ -1,0 +1,9 @@
+{{- /* A page's name where nothing around it says what it belongs to: the browser
+  title, og:title, the site feed, and an issue's own heading. A newsletter issue
+  is titled by its season alone, so the newsletter's name goes in front of it.
+*/ -}}
+{{- $title := .Title -}}
+{{- if and .IsPage (eq .Section "newsletter") -}}
+  {{- $title = printf "%s, %s" .Parent.Title .Title -}}
+{{- end -}}
+{{- return $title -}}

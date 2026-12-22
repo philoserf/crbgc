@@ -8,7 +8,7 @@
       {{ if .IsHome }}
         {{ .Site.Title }}
       {{ else }}
-        {{ .Title }} &middot;
+        {{ partial "page-title.html" . }} &middot;
         {{ .Site.Title }}
       {{ end }}
     </title>
@@ -31,7 +31,7 @@
       layout — X and Slack read title and description from the og: tags above.
     */}}
     {{ $ogType := cond .IsHome "website" "article" }}
-    {{ $ogTitle := cond .IsHome .Site.Title .Title }}
+    {{ $ogTitle := cond .IsHome .Site.Title (partial "page-title.html" .) }}
     <link rel="canonical" href="{{ .Permalink }}" />
     <meta property="og:type" content="{{ $ogType }}" />
     <meta property="og:title" content="{{ $ogTitle }}" />
@@ -82,7 +82,7 @@
       </a>
       {{ $section := .Section }}
       <nav class="site-nav">
-        {{ range slice "notices" "minutes" "news" "notes" "governance" }}
+        {{ range slice "notices" "minutes" "news" "newsletter" "notes" "governance" }}
           <a
             href="{{ printf "/%s/" . | relURL }}"
             {{ if eq $section . }}aria-current="page"{{ end }}

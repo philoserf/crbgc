@@ -17,6 +17,7 @@ content/
   notices/                        # RONR-required notices (meetings, motions, amendments)
   minutes/                        # meeting minutes archive
   news/                           # event recaps, announcements
+  newsletter/                     # The Ground Score, one issue a quarter
   notes/                          # essays, history, course architecture — the informal side
 layouts/                          # Hugo templates and partials
 assets/css/style.css              # site styles (Biome-managed)
@@ -24,16 +25,16 @@ static/                           # served at the root: the seal, favicons, the 
 hugo.toml                         # config: permalinks, disabled kinds, locale
 ```
 
-Each section under `content/` has an `_index.md` (the list page) and dated posts. Feeds: `/index.xml` is the site feed, rendered by `layouts/home.rss.xml` — every dated post, newest first, and nothing atemporal. `news` and `minutes` keep Hugo's built-in section feed. `governance` emits no feed (the documents carry no dates) and neither does `notices` (a feed cannot both be an archive and hide expired notices, so the surface was dropped rather than made wrong); both set `outputs: ["html"]` in their `_index.md`. A feed is an archive — items are never removed from one. `notes` sets it too, for a third reason: the site feed already carries every note, so a section feed would be almost entirely a duplicate of it.
+Each section under `content/` has an `_index.md` (the list page) and dated posts. Feeds: `/index.xml` is the site feed, rendered by `layouts/home.rss.xml` — every dated post, newest first, and nothing atemporal. `news`, `newsletter`, and `minutes` keep Hugo's built-in section feed. `governance` emits no feed (the documents carry no dates) and neither does `notices` (a feed cannot both be an archive and hide expired notices, so the surface was dropped rather than made wrong); both set `outputs: ["html"]` in their `_index.md`. A feed is an archive — items are never removed from one. `notes` sets it too, for a third reason: the site feed already carries every note, so a section feed would be almost entirely a duplicate of it.
 
-The homepage is curated, not a mirror of the nav. The nav carries five sections; the front page lists the latest notices, the latest news, and the governance documents — no Minutes and no Notes, by choice.
+The homepage is curated, not a mirror of the nav. The nav carries six sections; the front page lists the latest notices, the latest news, and the governance documents — no Minutes, no Newsletter, and no Notes, by choice.
 
 ## Conventions
 
 - **YAML frontmatter** across all content. TOML is only used in `hugo.toml`.
 - **`bun fmt`** formats everything except `layouts/` and `assets/`, which `bunfig.toml` excludes. **Biome** formats and lints the CSS in `assets/`. Run `task format` before committing.
 - **Everything in `layouts/` is hand-formatted.** These are Hugo templates, which `bun fmt` cannot parse — its HTML formatter would flatten `{{ if }}`/`{{ range }}` structure and reflow template comments as prose — and `index.llms.txt` and `home.rss.xml` are templates whose whitespace is the output. The exclusion lives in `bunfig.toml`; `bun fmt` also skips whatever `.gitignore` ignores.
-- **The title is the filename is the URL** — in the four dated sections. Hugo normalizes the title (lowercased, punctuation dropped, spaces to hyphens) into the URL segment; the filename is that same string, with no date prefix. No content file carries a `slug:`. `layouts/partials/validate-content.html` fails the build when a filename and its URL segment disagree, and when two posts in a section would claim the same URL.
+- **The title is the filename is the URL** — in the five dated sections. Hugo normalizes the title (lowercased, punctuation dropped, spaces to hyphens) into the URL segment; the filename is that same string, with no date prefix. No content file carries a `slug:`. `layouts/partials/validate-content.html` fails the build when a filename and its URL segment disagree, and when two posts in a section would claim the same URL.
 - **`governance` is deliberately exempt.** It is absent from `[permalinks]`, so a governance URL comes from its filename and a retitle cannot move it — which is what keeps the site's most heavily cited documents citable. The build checks those the other way round: the normalized title must match the filename, so a retitle that skips the rename still fails rather than orphaning the page from its own name.
 - **A new section is validated without being named.** `validate-content.html` checks every page and treats every section except `governance` as dated (the pages at the content root, About and Colophon, are exempt too), so a new section must carry dates — or, if it is atemporal, be added to the governance exemption. Every page's normalized title must also match its filename, so a section left out of `[permalinks]` — whose URLs then come from filenames, as governance's do — still cannot drift from its titles.
 - **Retitling a published post changes its URL.** Rename the file to match and list the old path under `aliases:`, which Hugo publishes as a redirect. Note that Hugo drops `&` entirely — "Dream Golf & Cabot" would give `dream-golf-cabot`, so write "and" in the title when you want it in the URL.
@@ -98,6 +99,14 @@ The homepage is curated, not a mirror of the nav. The nav carries five sections;
 
 1. Create `content/news/<normalized title>.md`.
 2. Minimal frontmatter: `title`, `description`, `date`. That's it.
+
+### A newsletter issue
+
+1. Create `content/newsletter/<season>-<year>.md`, titled "<Season> <Year>". `page-title.html` puts "The Ground Score" in front of it in the heading, the browser title, link previews, and the feed.
+2. Frontmatter: `title`, `description`, `date`, `issue` (its number), `image` (`<season>.svg`, from `assets/newsletter/`; the four drawings serve every year), and `image_alt`. `compiled` is optional, a line under the title for an issue written after its quarter.
+3. Date it the first of January, April, July, or October; the build fails on any other day. It reports the quarter just ended and closes with an "Ahead" section on the next. The template takes the reported quarter from `date` and lists its notes under "From the notes", so write no list by hand.
+4. The Spring issue's April 1 is the opening of Michigan's handicap season, which runs through October 31.
+5. An issue merged ahead of its date goes live at the first Friday rebuild on or after it. To publish on the day itself, run `task deploy` that day.
 
 ### Amending bylaws or standing rules
 
