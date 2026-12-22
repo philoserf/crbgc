@@ -1,0 +1,47 @@
+{{ define "main" }}
+  {{/* An issue is dated inside the quarter it covers, and the quarter comes from
+    that date: nothing else in frontmatter names it. "From the notes" lists the
+    notes dated in the same quarter, so no issue keeps a list by hand.
+  */}}
+  {{ $month := add (mul (div (sub (int .Date.Month) 1) 3) 3) 1 }}
+  {{ $start := time.AsTime (printf "%d-%02d-01" .Date.Year $month) }}
+  {{ $next := $start.AddDate 0 3 0 }}
+  <article>
+    {{ with .Params.image }}
+      {{ $path := printf "newsletter/%s" . }}
+      {{ with resources.Get $path }}
+        <img
+          class="issue-image"
+          src="{{ .RelPermalink }}"
+          alt="{{ $.Params.image_alt }}"
+          width="1200"
+          height="420"
+        />
+      {{ else }}
+        {{ errorf "%s: image %q is not in assets/newsletter/" $.File.Path . }}
+      {{ end }}
+    {{ end }}
+    <h1>{{ .Title }}</h1>
+    <p class="post-date">
+      {{ with .Params.issue }}No. {{ . }} &middot;{{ end }}
+      {{ $start.Format "January" }} to {{ ($next.AddDate 0 0 -1).Format "January 2006" }}
+      {{ with .Params.compiled }}<br />{{ . }}{{ end }}
+    </p>
+    {{ .Content }}
+    {{ $notes := where (where site.RegularPages "Section" "notes") "Date" "ge" $start }}
+    {{ with (where $notes "Date" "lt" $next).ByDate }}
+      <h2>From the notes</h2>
+      <p>The Club's essays dated in this quarter:</p>
+      <ul class="item-list">
+        {{ range . }}
+          <li>
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            <time class="item-date" datetime="{{ .Date.Format "2006-01-02" }}">
+              {{ .Date.Format "January 2" }}
+            </time>
+          </li>
+        {{ end }}
+      </ul>
+    {{ end }}
+  </article>
+{{ end }}

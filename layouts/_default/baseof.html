@@ -82,7 +82,7 @@
       </a>
       {{ $section := .Section }}
       <nav class="site-nav">
-        {{ range slice "notices" "minutes" "news" "notes" "governance" }}
+        {{ range slice "notices" "minutes" "news" "newsletter" "notes" "governance" }}
           <a
             href="{{ printf "/%s/" . | relURL }}"
             {{ if eq $section . }}aria-current="page"{{ end }}
