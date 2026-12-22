@@ -12,7 +12,9 @@ compiled: "Compiled in December 2026 from the Club's record."
 
 On Sunday, June 21, the Charter Members adopted a constitution, elected two officers, and adjourned in half an hour.
 
-Mark Ayers and Dean Chase formed the Club informally in the summer of 2000. For some twenty-five years it ran on habit and affection, and on a question asked on the tee: "We can make bogey here, right?" At the [2026 Annual Meeting](/minutes/minutes-2026-annual-meeting/) they gave it [Bylaws](/governance/bylaws/), a set of [Standing Rules](/governance/standing-rules/), and a parliamentary authority, _Robert's Rules of Order Newly Revised_. Ayers was elected Captain and Chase Secretary-Treasurer. Every vote was unanimous.
+Mark Ayers and Dean Chase formed the Club informally in the summer of 2000. For some twenty-five years it ran on habit and affection, and lately on a page of bylaws that held every course playable to an 84. At the [2026 Annual Meeting](/minutes/minutes-2026-annual-meeting/) they gave it new [Bylaws](/governance/bylaws/), a set of [Standing Rules](/governance/standing-rules/), and a parliamentary authority, _Robert's Rules of Order Newly Revised_. Ayers was elected Captain and Chase Secretary-Treasurer. Every vote was unanimous.
+
+The 84 is retired, and bogey takes its place, hole by hole. The question on the tee is now "We can make bogey here, right?"
 
 The Bylaws state the Object of the Club:
 
