@@ -41,6 +41,6 @@ Michigan's handicap season closed on October 31 and opens again on April 1. Unti
 
 The January notes take in a public course near Traverse City, a lost one in Georgia, a hickory wardrobe, and Charley Hull.
 
-- **April 1:** the season opens, and the Spring issue comes out
+- **April 1:** the season opens, and the Spring issue follows
 - **May 22:** the last day to submit a Bylaws amendment for the Annual Meeting
 - **June 21:** the [Annual Meeting](/notices/notice-of-2027-annual-meeting/), at Forest Dunes Golf Club, Roscommon, Michigan

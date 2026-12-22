@@ -26,7 +26,7 @@
         {{ errorf "%s: image %q is not in assets/newsletter/" $.File.Path . }}
       {{ end }}
     {{ end }}
-    <h1>{{ .Parent.Title }}, {{ .Title }}</h1>
+    <h1>{{ partial "page-title.html" . }}</h1>
     <p class="post-date">
       {{ with .Params.issue }}No. {{ . }} &middot;{{ end }}
       <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>

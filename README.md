@@ -102,10 +102,11 @@ The homepage is curated, not a mirror of the nav. The nav carries six sections; 
 
 ### A newsletter issue
 
-1. Create `content/newsletter/<season>-<year>.md`, titled "<Season> <Year>". The template puts "The Ground Score" in front of it in the heading.
+1. Create `content/newsletter/<season>-<year>.md`, titled "<Season> <Year>". `page-title.html` puts "The Ground Score" in front of it in the heading, the browser title, link previews, and the feed.
 2. Frontmatter: `title`, `description`, `date`, `issue` (its number), `image` (`<season>.svg`, from `assets/newsletter/`; the four drawings serve every year), and `image_alt`. `compiled` is optional, a line under the title for an issue written after its quarter.
 3. Date it the first of January, April, July, or October; the build fails on any other day. It reports the quarter just ended and closes with an "Ahead" section on the next. The template takes the reported quarter from `date` and lists its notes under "From the notes", so write no list by hand.
 4. The Spring issue's April 1 is the opening of Michigan's handicap season, which runs through October 31.
+5. An issue merged ahead of its date goes live at the first Friday rebuild on or after it. To publish on the day itself, run `task deploy` that day.
 
 ### Amending bylaws or standing rules
 
