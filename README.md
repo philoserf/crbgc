@@ -104,7 +104,8 @@ The homepage is curated, not a mirror of the nav. The nav carries six sections; 
 
 1. Create `content/newsletter/the-ground-score-<season>-<year>.md`, titled "The Ground Score, <Season> <Year>".
 2. Frontmatter: `title`, `description`, `date`, `issue` (its number), `image` (a file in `assets/newsletter/`), and `image_alt`. `compiled` is optional, a line under the title for an issue written after its quarter.
-3. Date it the last day of its quarter. The template takes the quarter from `date` and lists the notes dated in it under "From the notes", so write no list by hand.
+3. Date it the first of January, April, July, or October; the build fails on any other day. It reports the quarter just ended and closes with an "Ahead" section on the next. The template takes the reported quarter from `date` and lists its notes under "From the notes", so write no list by hand.
+4. The Spring issue's April 1 is the opening of Michigan's handicap season, which runs through October 31.
 
 ### Amending bylaws or standing rules
 

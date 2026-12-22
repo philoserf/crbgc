@@ -1,48 +1,39 @@
 ---
 title: "The Ground Score, Summer 2026"
-description: "Three Club traditions in eight days in Washington State, a draft code of rules, and five public courses near Rockford, Michigan."
-date: 2026-09-30
+description: "The Club adopts its Bylaws on the solstice, scrambles are put in their place, and three traditions wait for dates."
+date: 2026-07-01
 issue: 2
 image: summer-2026.svg
-image_alt: "A golf hole at dusk among firs, with a snow-capped mountain behind it"
+image_alt: "A golf hole in full summer, with green trees and a red flag"
 compiled: "Compiled in December 2026 from the Club's record."
 ---
 
-## Three traditions in eight days
+## On the solstice, the Club made it official
 
-The newly established Club took its season to Washington State and kept three of its five traditions between August 1 and August 8.
+On Sunday, June 21, the Charter Members adopted a constitution, elected two officers, and adjourned in half an hour.
 
-**Commons Day**, Saturday, August 1. An afternoon round at High Cedars, a public course with nothing but the green fee to get on it. Josh and Dickie, friends of the Club, joined, "proof enough that a public first tee doesn't ask who you belong to before it lets you play." [Read the recap](/news/commons-day/).
+Mark Ayers and Dean Chase formed the Club informally in the summer of 2000. For some twenty-five years it ran on habit and affection, and on a question asked on the tee: "We can make bogey here, right?" At the [2026 Annual Meeting](/minutes/minutes-2026-annual-meeting/) they gave it [Bylaws](/governance/bylaws/), a set of [Standing Rules](/governance/standing-rules/), and a parliamentary authority, _Robert's Rules of Order Newly Revised_. Ayers was elected Captain and Chase Secretary-Treasurer. Every vote was unanimous.
 
-**The Dew Sweeper Championship**, Friday, August 7. First light at Trophy Lake Golf and Casting. Shoes were soaked before the second hole, and the fog burned off by the back nine. [Read the recap](/news/dew-sweeper-championship/).
+The Bylaws state the Object of the Club:
 
-**Zen Juice Appreciation Day**, Saturday, August 8. High Cedars in the morning dew, with Josh and Dickie again, then a Glenmorangie 18 with a few drops of water as the sun set over Lake Tapps and lit the face of Mount Rainier. [Read the recap](/news/zen-juice-appreciation-day/).
+> To promote the ancient art of taking a pleasant walk on agreeable lawns in the company of friends, occasionally interrupted by the striking of small white balls toward distant holes.
 
-## Club business
+There are no dues. New Members are admitted only by the unanimous vote of the Charter Members. The minutes stay in draft until the Members approve them at the next Annual Meeting.
 
-**Thirty-four rules, for a vote in June.** A short match-play code, the [Rules of Golf](/governance/rules-of-golf/), went up in draft on September 17. It is written for "a few friends walking, one hole at a time, settling it between them." It governs nothing until the Members vote.
+## The Club's position on scrambles
 
-**A seal, and the notes come home.** The Club has a seal, the one at the head of this page. Its essays, once kept on a site of their own, moved to [the notes](/notes/) in September.
+"You never make your bogey; you make the team's borrowed birdie, and the card records a number that describes nobody's round." So a scramble will never count toward [the Colonel's Cup](/notes/the-colonels-cup/).
 
-## Where to play near Rockford
-
-Public courses within 50 miles of Rockford, Michigan, were scored against Alister MacKenzie's 13 principles, one point for each. The top five:
-
-1. Diamond Springs, 12.5
-2. Pilgrim's Run, 12
-3. American Dunes, 11.5
-4. The Mines, 11
-5. The Meadows at Grand Valley State University, 10.5
-
-The rest, and the reasons, are in [Ranking Rockford Golf Courses](/notes/ranking-rockford-golf-courses/).
+The Club plays one cheerfully all the same when the occasion calls for a crowd. The scramble carries the beginner, the once-a-year player, and the friend who came for the company. For a team format that is still honest golf, the Club reaches for foursomes. Read [Scrambles](/notes/scrambles/).
 
 ## A rule to carry
 
-> Consumption of scotch whisky from a flask is permitted and encouraged, particularly after a poor shot.
+> Bogey is the target. Members shall consider every hole playable to bogey, regardless of actual difficulty.
 
-The Zen Juice Protocol, from the [Standing Rules](/governance/standing-rules/#rules-of-play).
+The Bogey Standard, from the [Standing Rules](/governance/standing-rules/#rules-of-play).
 
-## On the calendar
+## Ahead: July to September
 
-- **Season's end:** margins against the Colonel are due for [the Colonel's Cup](/notes/the-colonels-cup/)
+- **Dates to be set:** Commons Day, the Dew Sweeper Championship, and Zen Juice Appreciation Day
+- **Four months left:** Michigan's handicap season runs through October 31
 - **June 21, 2027:** the [Annual Meeting](/notices/notice-of-2027-annual-meeting/), at Forest Dunes Golf Club, Roscommon, Michigan

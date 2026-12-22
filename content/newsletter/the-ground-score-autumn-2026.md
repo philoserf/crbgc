@@ -1,41 +1,49 @@
 ---
 title: "The Ground Score, Autumn 2026"
-description: "Johnny Fischer's last win for hickory, the anti-handicap, and a new price for the lost ball."
-date: 2026-12-31
+description: "Three Club traditions in eight days in Washington State, a draft code of rules, and the last month of the Michigan season."
+date: 2026-10-01
 issue: 3
 image: autumn-2026.svg
-image_alt: "A golf hole with its trees turned orange and gold"
+image_alt: "A golf hole with its trees turned, and a snow-capped mountain behind it"
+compiled: "Compiled in December 2026 from the Club's record."
 ---
 
-## Hickory had one hole left
+## Three traditions in eight days
 
-In September 1936, ninety years ago, Johnny Fischer carried wooden shafts into the final of the U.S. Amateur, against a game that had already gone over to steel.
+The newly established Club took its season to Washington State and kept three of its five traditions between August 1 and August 8.
 
-The USGA had approved steel in 1924, and by 1936 it was the material of serious competition. Fischer was no nostalgic. He was a former national collegiate champion from the University of Michigan and a Walker Cup player, and at Garden City Golf Club he beat a U.S. Open champion in a storm to reach the final.
+**Commons Day**, Saturday, August 1. An afternoon round at High Cedars, a public course with nothing but the green fee to get on it. Josh and Dickie, friends of the Club, joined, "proof enough that a public first tee doesn't ask who you belong to before it lets you play." [Read the recap](/news/commons-day/).
 
-There he met Jack McLean of Scotland. Playing on a sprained ankle taped between rounds, Fischer stood three down with eight to play. He was still one down on the 36th, the last green, where he made a twelve-foot putt to stay alive. On the first extra hole he made one of about twenty feet to win.
+**The Dew Sweeper Championship**, Friday, August 7. First light at Trophy Lake Golf and Casting. Shoes were soaked before the second hole, and the fog burned off by the back nine. [Read the recap](/news/dew-sweeper-championship/).
 
-The Society of Hickory Golfers names him the last player to win the Amateur with wood-shafted clubs. Read [The Last Hickory-Shafted Champion](/notes/the-last-hickory-shafted-champion/).
+**Zen Juice Appreciation Day**, Saturday, August 8. High Cedars in the morning dew, with Josh and Dickie again, then a Glenmorangie 18 with a few drops of water as the sun set over Lake Tapps and lit the face of Mount Rainier. [Read the recap](/news/zen-juice-appreciation-day/).
 
 ## Club business
 
-**The lost ball gets a price.** Under the Standing Rules, a Member who loses a ball drops another without penalty. The draft [Rules of Golf](/governance/rules-of-golf/) would charge one stroke. A revision on November 5 moves the drop to the edge of the fairway, and lets the hole be halved but not won. It is one of four questions reserved for the June vote, with the honor, the stymie, and the cart path.
+**Thirty-four rules, for a vote in June.** A short match-play code, the [Rules of Golf](/governance/rules-of-golf/), went up in draft on September 17. It is written for "a few friends walking, one hole at a time, settling it between them." It governs nothing until the Members vote.
 
-**On the site.** A new note now goes up every Friday, December added an [About page](/about/) and a [colophon](/colophon/), and this newsletter began.
+**A seal, and the notes come home.** The Club has a seal, the one at the head of this page. Its essays, once kept on a site of their own, moved to [the notes](/notes/) in September.
 
-## How bad is your bad golf?
+## Where to play near Rockford
 
-A Handicap Index averages the best eight of your last 20 score differentials. The anti-handicap averages the worst eight. The Captain has published both of his: 14.8 and 28.4.
+Public courses within 50 miles of Rockford, Michigan, were scored against Alister MacKenzie's 13 principles, one point for each. The top five:
 
-The Club keeps one number instead, the average margin against Colonel Bogey over a Member's last ten rounds, good days and bad together. [Work out your own](/notes/how-to-calculate-your-golf-anti-handicap/).
+1. Diamond Springs, 12.5
+2. Pilgrim's Run, 12
+3. American Dunes, 11.5
+4. The Mines, 11
+5. The Meadows at Grand Valley State University, 10.5
+
+The rest, and the reasons, are in [Ranking Rockford Golf Courses](/notes/ranking-rockford-golf-courses/).
 
 ## A rule to carry
 
-> Persimmon, hickory, and graphite all belong in the hands of a Member who knows why they chose them.
+> Consumption of scotch whisky from a flask is permitted and encouraged, particularly after a poor shot.
 
-Hold Equipment Lightly, from the [Standing Rules](/governance/standing-rules/#rules-of-play).
+The Zen Juice Protocol, from the [Standing Rules](/governance/standing-rules/#rules-of-play).
 
-## On the calendar
+## Ahead: October to December
 
-- **May 22, 2027:** the last day to submit a Bylaws amendment for the Annual Meeting
+- **October 31:** Michigan's handicap season closes
+- **Season's end:** margins against the Colonel are due for [the Colonel's Cup](/notes/the-colonels-cup/)
 - **June 21, 2027:** the [Annual Meeting](/notices/notice-of-2027-annual-meeting/), at Forest Dunes Golf Club, Roscommon, Michigan

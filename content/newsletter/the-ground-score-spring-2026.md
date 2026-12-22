@@ -1,24 +1,20 @@
 ---
 title: "The Ground Score, Spring 2026"
-description: "The Club adopts its Bylaws on the solstice, the newsletter explains its name, and scrambles are put in their place."
-date: 2026-06-30
+description: "Handicap season opens in Michigan, the Club has nothing written down, and the newsletter explains its name."
+date: 2026-04-01
 issue: 1
 image: spring-2026.svg
-image_alt: "A golf hole at sunrise near the solstice, with a red flag on the green"
+image_alt: "A golf hole at sunrise, with a red flag on the green"
 compiled: "Compiled in December 2026 from the Club's record."
 ---
 
-## On the solstice, the Club made it official
+## A standing game, not yet a standing club
 
-On Sunday, June 21, the Charter Members adopted a constitution, elected two officers, and adjourned in half an hour.
+Handicap season opens in Michigan today and runs through October 31. The Club comes to it the way it has every spring since it formed in the summer of 2000: with two founders, their friends, and nothing written down.
 
-Mark Ayers and Dean Chase formed the Club informally in the summer of 2000. For some twenty-five years it ran on habit and affection, and on a question asked on the tee: "We can make bogey here, right?" At the [2026 Annual Meeting](/minutes/minutes-2026-annual-meeting/) they gave it [Bylaws](/governance/bylaws/), a set of [Standing Rules](/governance/standing-rules/), and a parliamentary authority, _Robert's Rules of Order Newly Revised_. Ayers was elected Captain and Chase Secretary-Treasurer. Every vote was unanimous.
+No meeting, notice, or round is on record for the winter. The Club has no bylaws to meet under and no secretary to write to. It runs on habit and affection, and on a question asked on the tee: "We can make bogey here, right?"
 
-The Bylaws state the Object of the Club:
-
-> To promote the ancient art of taking a pleasant walk on agreeable lawns in the company of friends, occasionally interrupted by the striking of small white balls toward distant holes.
-
-There are no dues. New Members are admitted only by the unanimous vote of the Charter Members. The minutes stay in draft until the Members approve them at the next Annual Meeting.
+That question holds the whole position. Golf is a walk with friends, and a bogey is a good score and no disgrace.
 
 ## Why the Ground Score
 
@@ -28,19 +24,13 @@ At Great Yarmouth, in 1890 or 1891, Major Charles Wellman called this opponent w
 
 Medal play punishes one disastrous hole forever. A match against the ground score starts over at every tee, which is why the idea spread, and why the Club still plays it. The whole story is in [Colonel Bogey and the Bogey Competition](/notes/colonel-bogey-and-the-bogey-competition/).
 
-## The Club's position on scrambles
-
-"You never make your bogey; you make the team's borrowed birdie, and the card records a number that describes nobody's round." So a scramble will never count toward [the Colonel's Cup](/notes/the-colonels-cup/).
-
-The Club plays one cheerfully all the same when the occasion calls for a crowd. The scramble carries the beginner, the once-a-year player, and the friend who came for the company. For a team format that is still honest golf, the Club reaches for foursomes. Read [Scrambles](/notes/scrambles/).
-
 ## A rule to carry
 
-> Bogey is the target. Members shall consider every hole playable to bogey, regardless of actual difficulty.
+> If a Ball be stopp'd by any Person, Horse, Dog or anything else, The Ball so stop'd must be play'd where it lyes.
 
-The Bogey Standard, from the [Standing Rules](/governance/standing-rules/#rules-of-play).
+Article 10 of the [Gentlemen Golfers of Leith, 1744](/notes/rules-of-golf-1744/). The Club has no written rules of its own, so it borrows one.
 
-## On the calendar
+## Ahead: April to June
 
-- **Dates to be set:** Commons Day, the Dew Sweeper Championship, and Zen Juice Appreciation Day
-- **June 21, 2027:** the [Annual Meeting](/notices/notice-of-2027-annual-meeting/), at Forest Dunes Golf Club, Roscommon, Michigan
+- **April 1:** Michigan's handicap season opens
+- **June 21:** the summer solstice, a Sunday
