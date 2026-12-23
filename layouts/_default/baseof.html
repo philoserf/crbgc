@@ -33,6 +33,9 @@
     {{ $ogType := cond .IsHome "website" "article" }}
     {{ $ogTitle := cond .IsHome .Site.Title (partial "page-title.html" .) }}
     <link rel="canonical" href="{{ .Permalink }}" />
+    {{ if .IsPage }}{{ with .File }}
+      <link rel="alternate" type="text/markdown" href="{{ site.Params.markdownSource }}{{ .Path }}" />
+    {{ end }}{{ end }}
     <meta property="og:type" content="{{ $ogType }}" />
     <meta property="og:title" content="{{ $ogTitle }}" />
     <meta property="og:url" content="{{ .Permalink }}" />

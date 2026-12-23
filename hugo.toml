@@ -5,6 +5,10 @@ enableRobotsTXT = true
 locale = "en-US"
 disableKinds = ["taxonomy", "term"]
 
+[params]
+# Where content/ is served as plain markdown: each page's rel=alternate link, and llms.txt
+markdownSource = "https://raw.githubusercontent.com/philoserf/crbgc/main/content/"
+
 [permalinks]
 notices = "/notices/:slug/"
 minutes = "/minutes/:slug/"
