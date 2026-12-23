@@ -4,7 +4,6 @@ description: Golf learned at twelve, by feel. Then came coaches, launch monitors
 date: 2027-01-29
 ---
 
-
 My golf has improved since I began playing with hickory-shafted replicas of antique clubs. Given a century of advancement in golf club technology, this deserves some consideration.
 
 I learned to play golf in 1974, at twelve. I developed a sweeping swing, in part out of fear of damaging the golf course. Taking a divot seemed an unnecessarily destructive thing to do to such a nice lawn. I spent hours practicing around the green, chipping, pitching, hitting flop shots, and playing from the sand. I was discovering what could be done with a golf club. I had little understanding of swing mechanics, but I was developing an appreciation of the relationship between club, ball, and ground.
