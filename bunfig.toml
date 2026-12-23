@@ -4,4 +4,5 @@
 embeddedLanguageFormatting = "off"
 # layouts/ is Go templates, which bun fmt cannot parse; they are hand-formatted.
 # assets/ is CSS, which Biome formats and lints.
-ignorePatterns = ["layouts/**", "assets/**"]
+# content/notes/ is written by the vault's publish.py and overwritten on the next sync.
+ignorePatterns = ["layouts/**", "assets/**", "content/notes/**"]
