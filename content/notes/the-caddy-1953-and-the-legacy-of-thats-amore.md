@@ -16,8 +16,5 @@ It did well on release, taking in about $3.5 million in American rentals, and it
 
 Sources:
 
-- [The Caddy (film)](<https://en.wikipedia.org/wiki/The_Caddy_(film)>), Wikipedia. Release, production company, cast, filming dates and Lewis's hospital stay, budget, box office, and Donna Reed's Oscar.
-- [That's Amore](https://en.wikipedia.org/wiki/That%27s_Amore), Wikipedia. Warren and Brooks, Lewis's commission and payment (from Jerry Lewis and James Kaplan, _Dean & Me_, 2005), the Billboard peak, and the Oscar nomination.
-- [Moonstruck](https://en.wikipedia.org/wiki/Moonstruck), Wikipedia. The test screenings and the opening music, from Zach Schonfeld, _How Coppola Became Cage_, 2025.
-- [1953 Open Championship](https://en.wikipedia.org/wiki/1953_Open_Championship), Wikipedia. Hogan's three majors of 1953 and the Broadway parade on July 21.
-- [Martin and Lewis](https://en.wikipedia.org/wiki/Martin_and_Lewis), Wikipedia. The partnership's first night in Atlantic City and its last at the Copacabana.
+- Jerry Lewis and James Kaplan, _Dean & Me: (A Love Story)_ (Doubleday, 2005)
+- Zach Schonfeld, [_How Coppola Became Cage_](https://doi.org/10.1093/oso/9780197556375.001.0001) (Oxford University Press, 2023)
