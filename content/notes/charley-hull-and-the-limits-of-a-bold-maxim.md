@@ -18,5 +18,3 @@ Sources:
 
 - [Charley Hull ties for second after nearly pulling off Tiger-like shot at Pebble's 18th](https://www.nbcsports.com/golf/news/charley-hull-ties-second-after-nearly-pulling-tiger-shot-pebbles-18th), NBC Sports, July 10, 2023. The score as Hull understood it, Corpuz's birdie on 15, the bunker, the 11-foot putt, and "I'm not playing for second place."
 - ["Shy Kids Don't Get Sweets"](https://www.golfmonthly.com/news/shy-kids-dont-get-sweets-charley-hull-in-epic-player-caddie-conversation-on-us-open-final-hole), Golf Monthly, July 10, 2023. The exchange with her caddie.
-- [Charley Hull hails "aggressive" mindset](https://www.skysports.com/golf/news/12040/12918338/us-womens-open-charley-hull-hails-aggressive-mindset-after-runner-up-finish-at-pebble-beach), Sky Sports, July 10, 2023. The eagle, the six birdies, and the low round of the day.
-- [How Charley Hull nearly stole the show at Pebble](https://golf.com/news/shy-girls-sweets-charley-hull-show-pebble/), Golf.com, July 9, 2023. The seven-shot deficit at the start of the day.
