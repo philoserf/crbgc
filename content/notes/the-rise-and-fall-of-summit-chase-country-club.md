@@ -23,11 +23,7 @@ Summit Chase was a good, honest course, distinctive for its granite and never di
 Sources:
 
 - [Summit Chase Country Club](https://www.golfpass.com/travel-advisor/courses/4810-summit-chase-country-club), GolfPass. Northrup, 1973, yardage, rating, and slope; category averages; the 2018 ranking; the 2020 and 2021 reviews; the 2022 closing.
-- [Summit Chase Country Club](https://foretee.com/courses/georgia/snellville/usa/summit-chase-country-club--summit-chase-golf-course/4363/), foreTee. The two nines, the granite, and the water on ten and eighteen.
-- [Summit Chase Country Club](https://golflink.com/golf-courses/ga/snellville/summit-chase-country-club), GolfLink. The 1975 date.
 - [Gwinnett County country club wants to turn 18 holes into 250+ senior homes](https://www.wsbtv.com/news/local/gwinnett-county/gwinnett-county-country-club-wants-to-turn-18-holes-into-250-senior-homes/942452896/), Amanda C. Coyne, The Atlanta Journal-Constitution, via WSB-TV, April 22, 2019.
-- [Soleil Summit Chase](https://www.55places.com/georgia/communities/soleil-summit-chase), 55places. Builder, age limit, and prices.
 - [Closed country club in Gwinnett could soon be 100+ homes](https://www.wsbtv.com/news/local/gwinnett-county/closed-country-club-gwinnett-could-be-soon-be-100-homes-those-living-there-hope-it-doesnt/CY3JYQAWC5CITIHMMVGLPMPX3I/), Matt Johnson, WSB-TV, April 3, 2025. The closing, the overgrown fairways, the neighbors, and Britt.
-- [Zoning cases and public hearing dates](https://www.snellville.gov/planning-and-development/zoning-land-use-map-amendments/zoning-variance-cases/zoning-cases-public), City of Snellville. RZ 24-04 and LUP 24-02, Summit Chase West, approved with conditions.
 - [Planning Commission report, RZ 24-04 and LUP 24-02](https://www.snellville.gov/sites/default/files/uploads/planning-development/documents/2024%20Agenda%20Packet/RZ%2024-04%20LUP%2024-02/pc-case-report-rz-24-04-lup-24-02-03-03-2025.pdf), City of Snellville, February 25, 2025. The 95 acres, the 150 lots, and the unanimous recommendation to deny.
 - [Council approves Summit Chase country-club conversion](https://citizenportal.ai/articles/5932343/Georgia/Gwinnett-County/Snellville-City/Council-approves-Summit-Chase-countryclub-conversion-to-126150-new-homes-with-conditions), Citizen Portal, April 29, 2025. The April 28 vote.

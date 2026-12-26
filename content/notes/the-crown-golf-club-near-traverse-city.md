@@ -23,4 +23,3 @@ Sources:
 - [The Crown scorecard](https://golfthecrown.com/wp-content/uploads/2021/04/2021-scorecard.pdf), 2021. Yardages, ratings, slopes, par, and "Est. 1998."
 - [The Crown Golf Club](https://www.golfdigest.com/courses/mi/the-crown-golf-club-crown), Golf Digest. The design credit to Gary Pulsipher with Steve White.
 - [Crown Golf Club review](https://michigan.twoguyswhogolf.com/reviews/crown.html), Two Guys Who Golf. The fairways and greens, the seven ponds, holes 5, 6, and 18, and the practice facilities and pub.
-- [The Leelanau Club at Bahles Farms](https://www.golfpass.com/travel-advisor/courses/21196-the-leelanau-club-at-bahles-farms), GolfPass. Pulsipher as architect, the 1999 opening, and golfers' reviews of the orchards and elevated tees.
