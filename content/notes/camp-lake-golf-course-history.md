@@ -8,7 +8,9 @@ The nine-hole course that Grand Rapids–Sparta Moose Lodge No. 50 operates at 1
 
 ## Before golf: the Camp Lake resort
 
-Camp Lake was a recreational destination before golf arrived—a resort, hotel, bathing beach, boating, dancing, and picnic grounds, with activity documented back to at least the 1910s. This rests on the Sparta Township Historical Commission's holdings generally rather than on any item located and cited here.[^2]
+Camp Lake was a recreational destination before golf arrived, and the resort was operating by the summer of 1907. That July the Sparta Sentinel-Leader reported that B. H. Putman, "the popular manager of the Camp lake resort," had arranged a free musical entertainment at the lake for Sunday afternoon at 2:30, everyone invited. The same page advertised a Saturday evening dance there on August 3.[^28] In August the Northern Kent Pioneer association held its twenty-first annual picnic at the lake, with a boat race, a tug of war, and a baby show; the paper called it the best "held at that popular resort in a good many years," so the place was no novelty.[^29]
+
+A hotel and a bathing beach belong to the resort's story too, but they rest on the Sparta Township Historical Commission's holdings generally rather than on any item located and cited here.[^2]
 
 ## A splendid golf course, 1930
 
@@ -93,7 +95,7 @@ One database gives 1922 instead.[^24] That is chronologically plausible—it wou
 
 | Date               | Event                                                                                            |
 | ------------------ | ------------------------------------------------------------------------------------------------ |
-| 1910s              | Resort activity at Camp Lake: hotel, beach, boating, dancing, picnics.                           |
+| **1907**           | Camp Lake resort operating under manager B. H. Putman: music, dancing, picnics, a boat race.     |
 | Before 1930        | Golf course established at Camp Lake; founding date undetermined.                                |
 | **1930**           | Broman documented running an established course, clubhouse, beach, boats, and picnic grounds.    |
 | **1931**           | Broman enrolls in the Michigan State College greenkeepers' short course.                         |
@@ -124,7 +126,7 @@ Newspaper citations below are to the Sparta Township Historical Commission's dig
 
 [^1]: Moose International, "50–Grand Rapids–Sparta," lodge locator, <https://www.mooseintl.org/location/50-grand-rapids-sparta/>. Township location per Mapcarta, "Sparta Moose Lodge Golf Course," <https://mapcarta.com/26878300>.
 
-[^2]: Sparta Township Historical Commission, <https://spartahistory.org/>. [Specific page or record for Camp Lake resort activity TBD.]
+[^2]: Sparta Township Historical Commission, <https://spartahistory.org/>. [Specific page or record for the hotel and bathing beach TBD.]
 
 [^3]: _The Sentinel-Leader_ (Sparta, Mich.), July 11, 1930, p. 1. Archive: The Sentinel Leader - 07_1930 - Page 5 .pdf, <https://spartahistory.org/newspaper_splits/The%20Sentinel%20Leader/1930/The%20Sentinel%20Leader%20-%2007_1930%20-%20Page%205%20.pdf>. Snippet: "Charley Broman, in addition tci apiandM gulf conree" [OCR: "a splendid golf course"]. Masthead: vol. 31, no. 28; the paper was published Fridays in 1930.
 
@@ -175,3 +177,7 @@ Newspaper citations below are to the Sparta Township Historical Commission's dig
 [^26]: Camp Lake Association. [Source TBD.]
 
 [^27]: GolfMichigan.com, "Sparta Moose Lodge," <https://www.golfmichigan.com/golfcourses/sparta-moose-lodge> ("opened in 1950"); The Social Golfer, "Sparta Moose Lodge," <https://www.thesocialgolfer.com/golf-courses/united-states/michigan/sparta-moose-lodge> ("built in 1950").
+
+[^28]: _Sparta Sentinel-Leader_ (Sparta, Mich.), July 26, 1907, p. [no folio visible in the scan; inside page], "Happenings at Sparta." Archive: The Sentinel Leader - 07_1907 - Page 15 .pdf, first page of the file, <https://spartahistory.org/newspaper_splits/The%20Sentinel%20Leader/1907/The%20Sentinel%20Leader%20-%2007_1907%20-%20Page%2015%20.pdf>. Snippet: "B. H. Putman, the popular manager of the Camp lake resort, has arranged to give a free musical entertainment at the lake Sunday afternoon at 2:30." The page carries no date; the issue is identified from the masthead in the archive's 07_1907 - Page 13 (vol. 8, no. 28) and from the page's own references to July 27 and 28 as upcoming.
+
+[^29]: _Sparta Sentinel-Leader_ (Sparta, Mich.), August 16, 1907, p. 1. Archive: The Sentinel Leader - 07_1907 - Page 17 .pdf, filed under July, <https://spartahistory.org/newspaper_splits/The%20Sentinel%20Leader/1907/The%20Sentinel%20Leader%20-%2007_1907%20-%20Page%2017%20.pdf>. Snippet: "The Northern Kent Pioneer association's 21st annual picnic last Thursday at Camp lake was the best one that has been held at that popular resort in a good many years". Headline: "Old Settlers Turned Out"; vol. 8, no. 31.
