@@ -6,6 +6,8 @@ Hugo site for **The Common & Recent Bogeymens Golf Club** (C&RBGC), a small parl
 
 This repo holds Hugo source for the site. It is **not** the authoritative copy of the bylaws or rules — the governance documents render here, but their adoption history lives in [minutes](https://crbgc.org/minutes/). Amendments are recorded by editing the document and noting the vote in the meeting minutes.
 
+The [architectural decisions](docs/adr/) explain how we came to publish the site this way.
+
 ## Site structure
 
 ```
