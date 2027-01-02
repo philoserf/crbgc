@@ -52,13 +52,21 @@ The loss of the second nine is better dated than explained. Eighteen holes were 
 
 On June 5, 1963, the Sentinel-Leader announced "Camp Lake Golf Course Now Open," calling it "Sparta's newest business enterprise"—a description that plainly meant the renovated and reopened operation, not a new course. The owners were Gordon DeFouw and Eddie Way, his son-in-law, who had moved from Grand Rapids to the clubhouse and grounds they had recently bought from Harold Lester—"Lister" in the notice—and had set about rejuvenating. The paper gave the shape of the property plainly: "The course consists of nine holes lying west of Camp Lake and east of Division St."[^21] That is the nine that survives, on the same ground rather than on a separate course built nearby.
 
+## Two clubhouses, and the first fire
+
+The clubhouse that burned under the Moose was not the one golfers knew in the 1950s. In the lodge newsletter for November 2014, its historian, Don Swanson, recalled being a teenager in that decade and rowing a Camp Lake Pavilion boat to the course with two friends. They played a round, then went into the clubhouse for a drink and a few games of shuffleboard.[^30]
+
+He printed two photographs with the recollection. The first, captioned "Camp Lake Golf Club, Sparta, Mich.," shows the clubhouse of the 1950s: two stories, with a deep covered porch running around the lower one. The second, taken in July 1971, shows a tall A-frame with two golf carts parked on the lawn. Swanson calls it "the new A-frame building" put up "after the old Cub house burned down."[^30]
+
+So the property lost two clubhouses to fire, the first at some point between the 1950s and the summer of 1971. Nothing found so far dates that fire more closely, or says which building DeFouw and Way moved into in 1963. The notice says only that the clubhouse facilities had been "completely rejuvenated."[^21]
+
 ## Moose Lodge No. 50, 1974–1977
 
 The Grand Rapids–Sparta Moose Lodge No. 50, which began in downtown Grand Rapids and has moved twice,[^22] bought the property in 1974—the golf course together with its chalet clubhouse at 11510 N. Division Avenue. The lodge did not build a golf course; it acquired one already more than four decades old.
 
-The lodge's own retrospective, published in the North Kent Leader in January 1978, tells what followed. Members were meeting in the basement when, in June 1975, "a fire demolished the building." They rebuilt the basement themselves, hired a company to put up the shell of the upper story, and finished the interior with their own labor, moving upstairs in September 1977. The large dancing area was still unfinished when the article appeared, and secretary-treasurer Jim Bouman reported that membership and assets had grown substantially in the lodge's three years there. The occasion for the piece was a tribute dinner set for January 28, at which the Fellowship Degree went to Bill Pyard, Fred Lesert, and Dick Campbell.[^23]
+The lodge's own retrospective, published in the North Kent Leader in January 1978, tells what followed. Members were meeting in the basement when, in June 1975, "a fire demolished the building." The paper's photograph of the ruin, captioned "Burned Lodge Chalet 1975," shows the charred outline of the A-frame. They rebuilt the basement themselves, hired a company to put up the shell of the upper story, and finished the interior with their own labor, moving upstairs in September 1977. The large dancing area was still unfinished when the article appeared, and secretary-treasurer Jim Bouman reported that membership and assets had grown substantially in the lodge's three years there. The occasion for the piece was a tribute dinner set for January 28, at which the Fellowship Degree went to Bill Pyard, Fred Lesert, and Dick Campbell.[^23]
 
-The chalet Charley Broman's successors had rejuvenated in 1963 was therefore gone within two years of the Moose taking it over, and the building that stands on the site is the members' own work. The course they bought with it is the same nine holes the Sentinel-Leader described in 1963—west of Camp Lake, east of Division—which are in turn nine of the eighteen Broman had open in 1939.
+The A-frame was therefore gone within two years of the Moose taking it over, and the members finished the building that replaced it themselves. The course the lodge bought in 1974 is the same nine holes the Sentinel-Leader described in 1963—west of Camp Lake, east of Division—which are in turn nine of the eighteen Broman had open in 1939.
 
 ## The course today
 
@@ -109,8 +117,9 @@ One database gives 1922 instead.[^26] That is chronologically plausible—it wou
 | **1950**           | Lester named as the club's operator.                                                             |
 | **c. 1951**        | Broman's retirement, by the reckoning of his 1958 obituary.                                      |
 | **1963**           | Gordon DeFouw and Eddie Way buy from Lester, rejuvenate, and reopen as a **nine-hole course**.   |
+| 1950s–1971         | The two-story clubhouse burns, date unknown; an A-frame replaces it by July 1971.                |
 | **1974**           | Moose Lodge No. 50 buys the course and chalet clubhouse.                                         |
-| **June 1975**      | Fire destroys the chalet.                                                                        |
+| **June 1975**      | A second fire destroys the A-frame chalet.                                                       |
 | **1975–77**        | Members rebuild, much of the work their own.                                                     |
 | **September 1977** | Lodge moves into the reconstructed upstairs.                                                     |
 | **1978**           | Rebuilt lodge nearing completion.                                                                |
@@ -118,7 +127,7 @@ One database gives 1922 instead.[^26] That is chronologically plausible—it wou
 
 ## What remains unresolved
 
-Four questions the record does not answer. First, and largest, the fate of the second nine: it was gone by April 1948, but no item records its abandonment, nothing says whether Broman or Lester dropped them, and nothing says where they ran. Aerial photography, plats, and tax maps would be the way at it; recovering them would also recover the original architecture of the Camp Lake course and might push the lineage back past 1930. Second, the ownership between Broman and DeFouw: no deed confirms the 1947 sale to Harold Lester, and nothing squares it with a Broman retirement around 1951. Third, the day of the June 1975 fire; the 1978 retrospective gives only the month, and contemporary coverage falls outside the digitized range of both the Sentinel-Leader, which ends in 1971, and the North Kent Leader, which begins in 1977. Fourth, whether the course was ever officially rated.
+Five questions the record does not answer. First, and largest, the fate of the second nine: it was gone by April 1948, but no item records its abandonment, nothing says whether Broman or Lester dropped them, and nothing says where they ran. Aerial photography, plats, and tax maps would be the way at it; recovering them would also recover the original architecture of the Camp Lake course and might push the lineage back past 1930. Second, the ownership between Broman and DeFouw: no deed confirms the 1947 sale to Harold Lester, and nothing squares it with a Broman retirement around 1951. Third, the day of the June 1975 fire; the 1978 retrospective gives only the month, and contemporary coverage falls outside the digitized range of both the Sentinel-Leader, which ends in 1971, and the North Kent Leader, which begins in 1977. Fourth, the date of the earlier fire, and with it which clubhouse DeFouw and Way renovated in 1963. Fifth, whether the course was ever officially rated.
 
 ## A note on the sources
 
@@ -181,3 +190,5 @@ Newspaper citations below are to the Sparta Township Historical Commission's dig
 [^28]: Camp Lake Association. [Source TBD.]
 
 [^29]: GolfMichigan.com, "Sparta Moose Lodge," <https://www.golfmichigan.com/golfcourses/sparta-moose-lodge> ("opened in 1950"); The Social Golfer, "Sparta Moose Lodge," <https://www.thesocialgolfer.com/golf-courses/united-states/michigan/sparta-moose-lodge> ("built in 1950").
+
+[^30]: Don Swanson, "Historical Article," _Moose Echo_ (Grand Rapids–Sparta Moose Lodge No. 50), November 2014, p. 5, <https://static1.squarespace.com/static/5005b81a24ac85990456dead/t/5448751ee4b04131eb2f1e6c/1414034718090/November%2B2014.pdf#page=5>. Snippet: "The second picture is the new A-frame building that was build after the old Cub house burned down." A recollection of some sixty years, with two photographs; the July 1971 date is Swanson's, and the print's border carries a July date stamp.
